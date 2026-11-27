@@ -78,3 +78,8 @@
  .cdp-article .guide-rfq{padding:20px}
  .cdp-article .guide-button{width:100%}
 }
+
+/* Native, collapsed FAQs for the November 26 article batch. */
+.cdp-article .guide-faq details{border-bottom:1px solid #e3e6e8;padding:14px 0}
+.cdp-article .guide-faq summary{cursor:pointer;font-weight:700;font-size:16px;line-height:1.5;color:#162b35}
+.cdp-article .guide-faq details p{margin:14px 0 4px}

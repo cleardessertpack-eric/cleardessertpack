@@ -2,6 +2,66 @@
 const applyArticleEnquiryContext = () => {
   if (window.location.pathname.replace(/\/$/, '') !== '/contact') return;
   const contexts = {
+  "filling-tiramisu-containers-clean-layers": {
+    "product": "Filling & presentation — tiramisu containers",
+    "application": "How to Fill Tiramisu Containers with Clean, Visible Layers",
+    "fields": [
+      "Finished dessert dimensions and topping height",
+      "Direct-fill or inserted-portion process",
+      "Preferred body and matching lid",
+      "Order quantity and destination postcode"
+    ]
+  },
+  "tiramisu-containers-250g-500g": {
+    "product": "Portion weight — tiramisu containers",
+    "application": "250g and 500g Tiramisu Containers: Choose by Filled Weight",
+    "fields": [
+      "Target dessert-only weight and recipe version",
+      "Finished dimensions and topping height",
+      "Candidate model and matching lid",
+      "Order quantity and destination postcode"
+    ]
+  },
+  "single-serve-vs-family-tiramisu-containers": {
+    "product": "Single portions & sharing — tiramisu containers",
+    "application": "Single-Serve vs Family-Size Tiramisu Containers for Bakeries",
+    "fields": [
+      "Individual and sharing dessert dimensions and weights",
+      "Serving and carrying method",
+      "Candidate models and quantities by SKU",
+      "Destination country and postcode"
+    ]
+  },
+  "storing-empty-tiramisu-containers": {
+    "product": "Empty packaging storage — tiramisu containers",
+    "application": "How to Store Empty Tiramisu Containers Before Filling",
+    "fields": [
+      "Body and matching lid references",
+      "Current packing and storage or handling issue",
+      "Affected quantity and batch if relevant",
+      "Order quantity and destination postcode"
+    ]
+  },
+  "tiramisu-container-inventory-reorder": {
+    "product": "Inventory & replenishment — tiramisu containers",
+    "application": "Tiramisu Container Inventory: When to Reorder Bodies and Lids",
+    "fields": [
+      "Body and matching lid references",
+      "Usable component stock and required quantities",
+      "Counting units and confirmed carton quantities",
+      "Destination postcode and required delivery window"
+    ]
+  },
+  "tiramisu-packaging-distributor-starter-range": {
+    "product": "Distributor sourcing — tiramisu containers",
+    "application": "Tiramisu Packaging for Distributors: Build a Starter Range",
+    "fields": [
+      "Trade customer types and requested portion formats",
+      "Candidate models and opening quantities",
+      "Preferred resale unit and matching lid",
+      "Destination country and postcode"
+    ]
+  },
   "glass-vs-plastic-tiramisu-containers": {
     "product": "Tiramisu containers — material selection",
     "application": "Glass vs Plastic Tiramisu Containers: Choosing for Bakery Sales",

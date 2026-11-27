@@ -6,7 +6,7 @@ const read = file => fs.readFileSync(path.join(root, file), 'utf8');
 const templates = Object.fromEntries(['site-header', 'site-footer', 'inquiry-form', 'inquiry-form-compact', 'inquiry-form-contact'].map(name => [name, read(`partials/${name}.html`).trim()]));
 const pages = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(([, url]) => new URL(url).pathname);
 // These articles use one compact quotation action, with context passed to Contact.
-const compactArticleRoutes = new Set(["/tiramisu-container-size-guide", "/tiramisu-container-wholesale-buying-guide", "/glass-vs-plastic-tiramisu-containers", "/tiramisu-containers-refrigerated-display", "/tiramisu-container-lid-not-closing", "/stacking-filled-tiramisu-containers", "/tiramisu-containers-for-delivery", "/tiramisu-container-cost-per-set"]);
+const compactArticleRoutes = new Set(["/tiramisu-container-size-guide", "/tiramisu-container-wholesale-buying-guide", "/glass-vs-plastic-tiramisu-containers", "/tiramisu-containers-refrigerated-display", "/tiramisu-container-lid-not-closing", "/stacking-filled-tiramisu-containers", "/tiramisu-containers-for-delivery", "/tiramisu-container-cost-per-set", "/filling-tiramisu-containers-clean-layers", "/tiramisu-containers-250g-500g", "/single-serve-vs-family-tiramisu-containers", "/storing-empty-tiramisu-containers", "/tiramisu-container-inventory-reorder", "/tiramisu-packaging-distributor-starter-range"]);
 const activeSection = route => {
   if (['/clear-dessert-box-sizes', '/packaging-kits', '/wholesale-tiramisu-boxes', '/transparent-plastic-dessert-boxes', '/glass-baking-dishes'].includes(route)) return '/products';
   if (route === '/applications') return '/factory';

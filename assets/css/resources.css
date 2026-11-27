@@ -52,3 +52,6 @@
 @media(max-width:760px){.resource-container{width:calc(100% - 36px)}.resources-intro{padding-top:22px;padding-bottom:20px}.resources-breadcrumb{margin-bottom:20px}.resources-intro h1{font-size:28px}.resources-layout.is-interactive{grid-template-columns:minmax(0,1fr);gap:24px}.resource-filters{position:static;padding:18px}.resource-topic-options{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.resources-library{padding-bottom:40px}}
 @media(max-width:480px){.resource-grid{grid-template-columns:minmax(0,1fr)}.resource-sort-controls{gap:12px}.resource-sort-row{font-size:12px}.resource-sort-controls button{font-size:12px}.resource-card h2{font-size:18px}.resource-card p{font-size:14px}.resource-card-body{padding:20px}.resource-media{aspect-ratio:16/10}.resource-topic-options label{font-size:12px}.resources-intro h1{font-size:26px}.resources-intro>p{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.resource-card{transition:none}}
+
+/* Keep model annotations intact on the six new catalogue-image cards. */
+.resource-media--catalogue img{object-fit:contain;background:#080a0b}
