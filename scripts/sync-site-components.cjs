@@ -42,6 +42,10 @@ for (const route of pages) {
   }
   if (!html.includes('href="/assets/css/site-components.css"')) html = html.replace('</head>', '  <link rel="stylesheet" href="/assets/css/site-components.css" />\n</head>');
   if (!html.includes('src="/assets/js/site-components.js"')) html = html.replace('</body>', '  <script src="/assets/js/site-components.js" defer></script>\n</body>');
+  // Load the interior theme last so page-specific layouts keep their own structure.
+  if (route !== '/' && !html.includes('href="/assets/css/inner-pages.css"')) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/assets/css/inner-pages.css" />\n</head>');
+  }
   if (html.includes('{{')) throw new Error(`Unresolved placeholder in ${file}`);
   fs.writeFileSync(path.join(root, file), html);
 }
