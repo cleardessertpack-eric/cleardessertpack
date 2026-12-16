@@ -32,6 +32,12 @@ for (const route of pages) {
   }
   const quoteHref = compactArticleRoutes.has(route) ? '#quoteForm' : formId ? `#${formId}` : '/contact#contact-inquiry-form';
   let header = templates['site-header'].replaceAll('{{QUOTE_HREF}}', quoteHref);
+  // The homepage has its own payment terms. Keep all navigation shared.
+  if (route === '/') {
+    const notice = /<div class="cdp-topbar cdp-payment-notice">[\s\S]*?<\/div>/;
+    const homeNotice = html.match(notice)?.[0];
+    if (homeNotice) header = header.replace(notice, () => homeNotice);
+  }
   header = header.replace(`<a href="${activeSection(route)}">`, `<a href="${activeSection(route)}" class="cdp-active" aria-current="${route === activeSection(route) ? 'page' : 'true'}">`);
   html = replaceComponent(html, 'site-header', /<div class="topbar">[\s\S]*?<\/header>/, header);
   html = replaceComponent(html, 'site-footer', /<footer\b[\s\S]*?<\/footer>/, templates['site-footer']);
