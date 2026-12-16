@@ -230,7 +230,8 @@ details p{margin-bottom:0}
       }
     }
   ]
-}</script>
+}
+  </script>
 
   <script type="application/ld+json">
   {
@@ -265,6 +266,9 @@ details p{margin-bottom:0}
           <a href="/products">Products <span aria-hidden="true" style="font-size:10px;margin-left:2px">▼</span></a>
           <div class="cdp-dropdown-menu">
             <a href="/products">All Products</a>
+            <a href="/wholesale-tiramisu-boxes">Wholesale Tiramisu Boxes</a>
+            <a href="/transparent-plastic-dessert-boxes">Transparent Plastic Dessert Boxes</a>
+            <a href="/glass-baking-dishes">Glass Baking Dishes</a>
             <a href="/clear-dessert-box-sizes">Box Sizes &amp; Specs</a>
             <a href="/packaging-kits">Packaging Kits</a>
           </div>
@@ -356,13 +360,13 @@ details p{margin-bottom:0}
 <div><h3>Heating</h3>Do not bake or microwave food in these boxes. Cool the dessert before packing and verify your filling temperature.</div>
 <div><h3>Lid fit &amp; liquids</h3>A snap lid is no guarantee of a watertight seal. Test the actual espresso soak or syrup under transport conditions.</div>
 <div><h3>Custom tooling</h3>Stock sizes use existing molds. New dimensions or embossed logos may need new tooling and higher minimums. Sleeves and stickers use the existing box.</div></div></div></section>
-<section id="faq" class="container block"><h2>Frequently Asked Questions</h2><details open><summary>What is the minimum order quantity (MOQ) for wholesale clear tiramisu boxes?</summary><p><strong>Standard plastic tiramisu boxes start at one master carton.</strong> For example, SSM-002 lists 294 pieces per carton and HK-034 lists 12. Ask for separate minimums for printed sleeves, labels and mixed orders.</p></details>
+<section class="section" id="faq"><div class="container block"><h2>Frequently Asked Questions</h2><details open><summary>What is the minimum order quantity (MOQ) for wholesale clear tiramisu boxes?</summary><p><strong>Standard plastic tiramisu boxes start at one master carton.</strong> For example, SSM-002 lists 294 pieces per carton and HK-034 lists 12. Ask for separate minimums for printed sleeves, labels and mixed orders.</p></details>
 <details open><summary>Are matching lids included in the quoted unit price?</summary><p><strong>Lids are included only when the quotation specifies a complete set.</strong> Ask for the price per base and per base with a matching lid. Check both packing counts before comparing suppliers.</p></details>
 <details open><summary>Can I order physical samples before placing a bulk order?</summary><p><strong>Yes, you can request box and lid samples before ordering in bulk.</strong> Send the model codes and delivery postcode for sample availability and courier costs. Test topping clearance, lid retention and stacking with your own dessert.</p></details>
 <details open><summary>What is the difference between your PS and PET tiramisu boxes for US and UK buyers?</summary><p><strong>Choose PS for a rigid display box or trial the PET E1300 for chilled delivery.</strong> Test the filled pack on your route and check local recycling options. Request food-contact records for the exact base, lid and destination market.</p></details>
 <details open><summary>Can you customize box sizes, paper sleeves, and cocoa stencils?</summary><p><strong>Yes, you can brand a stock size or request a custom mold for a new shape.</strong> Send the finished dessert dimensions and vector artwork in AI or PDF format. We can check the sleeve fit and stencil opening before quoting tooling separately.</p></details>
 <details open><summary>What information do you need to prepare an accurate wholesale and freight quote?</summary><p><strong>Send the model codes or dessert dimensions, quantities, branding needs and destination port or postcode.</strong> Specify whether you need lids, your preferred trade term and the delivery date. Ask for carton dimensions, gross weight and total shipment volume.</p></details>
-<a href="/how-to-test-tiramisu-packaging-samples">How to test packaging samples →</a></section>
+<a href="/how-to-test-tiramisu-packaging-samples">How to test packaging samples →</a></div></section>
 <a id="review" hidden href="#inquiry"></a>
 <section class="section inquiry" id="inquiry">
       <div class="container inquiry-grid">
@@ -381,7 +385,7 @@ details p{margin-bottom:0}
 <form class="cdp-inquiry" id="quoteForm" name="Wholesale Inquiry Form" data-inquiry-form data-compact-inquiry>
           <input type="hidden" name="item_no" value="" />
           <select id="quoteForm-product" hidden aria-hidden="true" name="product"><option value="" selected>Select product type</option><option>Rectangular tiramisu box</option><option>Round dessert container</option><option>Oval glass dish</option><option>Square dessert cup</option><option>Mini dessert cups</option><option>Family / catering tray</option><option>Dome-lid cup</option><option>Custom packaging project</option></select>
-          <div id="chosen" aria-live="polite"></div><div class="cdp-form-grid">
+          <div class="cdp-form-grid">
             <div class="cdp-field"><label for="quoteForm-name">Your name *</label><input id="quoteForm-name" name="name" required autocomplete="name" placeholder="Your name" /></div>
             <div class="cdp-field"><label for="quoteForm-email">Email / WhatsApp *</label><input id="quoteForm-email" name="contact" required autocomplete="email" placeholder="Email or WhatsApp number" /></div>
             <div class="cdp-field cdp-full"><label for="quoteForm-message">What do you need? <span style="font-weight:400">(optional)</span></label><textarea id="quoteForm-message" name="message" placeholder="Box size, quantity or a product you like"></textarea></div>
@@ -444,7 +448,10 @@ details p{margin-bottom:0}
   const item = form.elements.item_no;
   const product = form.elements.product;
   const buttons = [...document.querySelectorAll('[data-model]')];
-  const chosen = document.getElementById('chosen');
+  const chosen = document.createElement('div');
+  chosen.id = 'chosen';
+  chosen.setAttribute('aria-live','polite');
+  form.prepend(chosen);
   const review = document.getElementById('review');
   const selected = new Set();
   const samples = new Option('Sample kit request', 'Sample kit request');
