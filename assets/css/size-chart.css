@@ -17,7 +17,7 @@
 .sizes-page .size-search-icon{position:absolute;top:8px;left:12px;font-size:22px;line-height:1;color:#75828a;pointer-events:none}
 .sizes-page .size-search input{width:100%;height:38px;padding:8px 13px 8px 37px;border:1px solid #d8dfe2;border-radius:7px;background:#fff;color:#13212d;outline:none;font-size:13px}
 .sizes-page .size-search input:focus{border-color:#e83b3f;box-shadow:0 0 0 3px rgba(232,59,63,.12)}
-.sizes-page .size-table-wrap{overflow-x:auto;border:1px solid #e4e8ea;border-radius:9px;scrollbar-color:#cdd4d7 transparent}
+.sizes-page .size-table-wrap{position:relative;overflow-x:auto;border:1px solid #e4e8ea;border-radius:9px;scrollbar-color:#cdd4d7 transparent}
 .sizes-page .size-table{width:100%;min-width:815px;border-collapse:collapse;text-align:left;font-size:13px;line-height:1.4}
 .sizes-page .size-table thead{background:#f7f8f8;color:#5c6870}
 .sizes-page .size-table th,.sizes-page .size-table td{padding:11px 13px;vertical-align:middle;border-bottom:1px solid #edf0f1}

@@ -10,7 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const query = input.value.trim().toLocaleLowerCase();
     let visible = 0;
     rows.forEach(row => {
-      const match = row.textContent.toLocaleLowerCase().includes(query);
+      const match = row.textContent.toLocaleLowerCase().includes(query) ||
+        row.querySelector('.size-model').textContent.toLowerCase().replace(/-/g, '').includes(query);
       row.hidden = !match;
       if (match) visible++;
     });

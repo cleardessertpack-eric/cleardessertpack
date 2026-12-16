@@ -375,6 +375,31 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
   #products .line{align-items:start;flex-direction:column}
   #products .line h2{font-size:24px}
 }
+/* Show the same catalog photos without their specification callouts in this preview. */
+#handled-boxes{border-top:1px solid var(--line);padding-top:clamp(30px,3.1vw,48px)}
+.handle-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(26px,4vw,64px)}
+.handle-card{display:grid;grid-template-columns:49% 1fr;align-items:center;gap:clamp(16px,2vw,32px)}
+.handle-photo{display:grid;place-items:center;position:relative;overflow:hidden;aspect-ratio:1.24;background:#000;border-radius:12px}
+.handle-photo img{position:absolute;max-width:none;filter:contrast(1.075);width:auto;transition:transform .4s}
+.handle-photo:hover img{transform:scale(1.035)}
+.handle-photo img[src*="hk-2380-"]{height:165%;translate:0 4%;clip-path:polygon(23% 20%,75.6% 20%,75.6% 63%,71% 66%,64% 69%,57% 70%,42% 70%,34% 68.5%,28% 65%,23% 60%)}
+.handle-photo img[src*="hk-2680-"]{height:146%;translate:8.5% 3%;clip-path:polygon(10.25% 16%,72.45% 16%,72.45% 62%,67% 67%,63% 70%,57% 73%,49% 75.3%,44% 75.9%,37% 75.9%,30% 74.6%,23% 72.2%,17% 68.5%,13% 64%,13% 56.7%,10.25% 56.7%)}
+.handle-card h3{font-size:clamp(20px,1.8vw,26px)}
+.handle-card h3 a:hover{color:var(--clay)}
+.handle-card p{font-size:16px;margin:6px 0 16px;line-height:1.6}
+.handle-card span{display:block}
+@media(max-width:880px){
+  .handle-grid{gap:24px}
+  .handle-card{display:block}
+  .handle-photo{margin-bottom:16px;aspect-ratio:1.4}
+}
+@media(max-width:600px){
+  .handle-grid{grid-template-columns:1fr}
+  .handle-card{display:grid;grid-template-columns:46% 1fr;gap:14px}
+  .handle-photo{margin:0;aspect-ratio:1}
+  .handle-card p{font-size:14px;margin:4px 0 10px}
+  .handle-card button{min-width:0;padding:10px;font-size:13px}
+}
 </style>
 
   <script type="application/ld+json">
@@ -619,6 +644,27 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
 <article class="pack" data-group="catering"><a href="/products#hk-034"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-034-large-clear-tiramisu-box-4500ml.webp" alt="HK-034 4,500 ml clear PS tiramisu container (37 × 20 × 7.2 cm)"><h3>HK-034 <small>PS</small></h3></a><b>152.2 fl oz · 4,500 ml</b><br>14.57 × 7.87 × 2.83 in<br>37 × 20 × 7.2 cm<br>12 pcs/case<button type="button" data-model="HK-034" aria-pressed="false">+ Add to Quote</button></article>
 </div>
   <p class="note">US fluid ounces are approximate. Check the space under the lid with a sample. Case counts refer to individual pieces. Confirm base and lid quantities separately.</p>
+</section>
+<section id="handled-boxes" class="container block" aria-labelledby="handled-title">
+  <div class="line"><h2 id="handled-title">Round PET boxes with handles</h2><a class="link" href="/products#pet-dessert-boxes">Compare PET boxes <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+  <div class="handle-grid">
+    <article class="handle-card">
+      <a class="handle-photo" href="/products#hk-2380"><img loading="lazy" decoding="async" width="1200" height="1200" src="/assets/img/products/hk-2380-round-pet-dessert-box-with-handle-1800ml.webp" alt="HK-2380 clear round PET dessert box with a brown carry handle, 1800 ml, 23 cm diameter"></a>
+      <div>
+        <h3><a href="/products#hk-2380">HK-2380</a></h3>
+        <p><strong>1,800 ml</strong> · 60.9 fl oz<span>Ø23 × 8 cm</span><span>MOQ 24 pcs</span></p>
+        <button type="button" data-model="HK-2380" aria-pressed="false">+ Add to Quote</button>
+      </div>
+    </article>
+    <article class="handle-card">
+      <a class="handle-photo" href="/products#hk-2680"><img loading="lazy" decoding="async" width="1200" height="1200" src="/assets/img/products/hk-2680-round-pet-dessert-box-with-handle-3000ml.webp" alt="HK-2680 clear round PET dessert box with a brown carry handle, 3000 ml, 26 cm diameter"></a>
+      <div>
+        <h3><a href="/products#hk-2680">HK-2680</a></h3>
+        <p><strong>3,000 ml</strong> · 101.4 fl oz<span>Ø26 × 8 cm</span><span>MOQ 12 pcs</span></p>
+        <button type="button" data-model="HK-2680" aria-pressed="false">+ Add to Quote</button>
+      </div>
+    </article>
+  </div>
 </section>
 <section id="custom" class="tint">
   <div class="container pair block">

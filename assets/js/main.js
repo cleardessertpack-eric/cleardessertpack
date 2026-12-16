@@ -255,7 +255,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const message = form.querySelector('[name="message"]');
     const squares = ["SSM-004", "SSM-205", "SSM-024", "SSM-018"];
     const rectangles = ["HK-28188", "HK-21157", "E1300", "SM-040", "SSM-045", "SSM-002", "SSM-012", "SSM-028", "HK-37106"];
-    const product = sku === "SSM-016" ? "Round dessert container" : squares.includes(sku) ? "Square dessert cup" :
+    const product = ["HK-2380", "HK-2680"].includes(sku) ? "Round PET box with handle" :
+      sku === "SSM-016" ? "Round dessert container" : squares.includes(sku) ? "Square dessert cup" :
       /^OGBD-/.test(sku) ? "Oval glass dish" : ["HK-034", "HK-30117", "HK-40117"].includes(sku) ? "Family / catering tray" :
       rectangles.includes(sku) ? "Rectangular tiramisu box" : "";
     if (item) item.value = sku;

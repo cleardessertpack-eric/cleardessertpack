@@ -15,8 +15,8 @@ let html = fs.readFileSync(path.join(root, 'products.html'), 'utf8');
 // The redesigned catalogue already contains its cards in the HTML source.
 if (html.includes('<main class="product-index">')) {
   const cards = (html.match(/class="wholesale-product" id=/g) || []).length;
-  if (cards !== 22) throw new Error(`Expected 22 static product cards, found ${cards}`);
-  console.log('Preserved 22 static cards in the products collection.');
+  if (cards !== 24) throw new Error(`Expected 24 static product cards, found ${cards}`);
+  console.log('Preserved 24 static cards in the products collection.');
   process.exit(0);
 }
 for (const material of ['PS', 'PET']) {
