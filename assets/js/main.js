@@ -268,9 +268,17 @@ document.addEventListener("DOMContentLoaded", function () {
       /^OGBD-/.test(sku) ? "Oval glass dish" : ["HK-034", "HK-30117", "HK-40117"].includes(sku) ? "Family / catering tray" :
       rectangles.includes(sku) ? "Rectangular tiramisu box" : "";
     if (item) item.value = sku;
-    if (select) select.value = select.tagName === "INPUT" ? `${product || "Product"} · ${sku}` : product;
+    // Only Contact has a free-text product field. Keep the existing select option values elsewhere.
+    const catalogEnquiry = form.id === "contact-inquiry-form" && select?.tagName === "INPUT" && !!product;
+    const label = catalogEnquiry && squares.includes(sku) ? "Clear square box" : product;
+    if (select) select.value = select.tagName === "INPUT" ? `${label || "Product"} · ${sku}` : product;
     if (message && (!message.value.trim() || message.dataset.prefilled === message.value)) {
-      message.value = `Hi, I am interested in SKU: ${sku}. Please confirm dimensions, capacity, MOQ, carton packing and sample details.`;
+      const quoteRequest = !catalogEnquiry ? "" : /^OGBD-/.test(sku)
+        ? "Please quote per dish and confirm the number of dishes per carton."
+        : "Please quote per set (one box and one matching lid) and confirm the number of sets per carton.";
+      message.value = quoteRequest
+        ? `Hi, I am interested in ${sku}. ${quoteRequest} Please confirm dimensions, capacity, MOQ and sample details.`
+        : `Hi, I am interested in SKU: ${sku}. Please confirm dimensions, capacity, MOQ, carton packing and sample details.`;
       message.dataset.prefilled = message.value;
     }
   }
