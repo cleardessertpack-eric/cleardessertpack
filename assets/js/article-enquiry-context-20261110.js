@@ -127,7 +127,7 @@ const applyArticleEnquiryContext = () => {
     'tiramisu-container-size-guide': {
       product: 'Tiramisu containers — size selection',
       application: 'Tiramisu container size selection',
-      fields: ['Selected model (if known)', 'Finished dessert length × width × height', 'Space needed beneath the closed lid', 'Bodies / lids / complete sets and quantity', 'Destination country and postcode']
+      fields: ['Selected model or models (if known)', 'Finished dessert length × width × height including board and topping', 'Target portion weight if filling directly', 'Space needed beneath the closed lid', 'Sets per model (one box and one matching lid per set)', 'Destination country and postcode']
     },
     'tiramisu-container-wholesale-buying-guide': {
       product: 'Wholesale tiramisu container order',
