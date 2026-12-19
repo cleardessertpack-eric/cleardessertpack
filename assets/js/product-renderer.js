@@ -4,6 +4,12 @@
  */
 
 const ProductRenderer = {
+  cartonQuantity(product) {
+    if (product.packing_review || !product.qty_per_ctn) return "Confirm packing";
+    const unit = ["PS", "PET"].includes(product.material) ? "sets" : "pcs";
+    return product.qty_per_ctn + " " + unit;
+  },
+
   /**
    * Render the product grid for products.html
    * @param {string} containerId - The ID of the container element
@@ -37,7 +43,7 @@ const ProductRenderer = {
                 <li><strong>Item:</strong> ${product.sku}</li>
                 <li><strong>Size:</strong> ${product.dimension_review ? "Confirm dimensions" : product.size_cm}</li>
                 <li><strong>Volume:</strong> ${product.specification_review ? "Confirm capacity" : product.capacity_ml + " ml"}</li>
-                <li><strong>QTY/CTN:</strong> ${product.packing_review ? "Confirm packing" : product.qty_per_ctn + " pcs"}</li>
+                <li><strong>QTY/CTN:</strong> ${ProductRenderer.cartonQuantity(product)}</li>
                 ${product.review_note ? `<li class="spec-review"><strong>Before ordering:</strong> ${product.review_note}</li>` : ""}
                 <li><strong>Best for:</strong> ${product.best_for}</li>
               </ul>
@@ -83,7 +89,7 @@ const ProductRenderer = {
           <td style="padding: 14px; font-weight: bold; color: var(--coffee); font-size: 14px;">${product.sku}</td>
           <td style="padding: 14px; color: var(--ink); font-weight: bold; font-size: 14px;">${product.dimension_review ? "Confirm dimensions" : product.size_cm}</td>
           <td style="padding: 14px; color: var(--caramel); font-weight: bold; font-size: 14px;">${product.specification_review ? "Confirm capacity" : product.capacity_ml + " ml"}</td>
-          <td style="padding: 14px; font-size: 14px; color: var(--ink);">${product.packing_review ? "Confirm packing" : product.qty_per_ctn + " pcs/ctn"}</td>
+          <td style="padding: 14px; font-size: 14px; color: var(--ink);">${ProductRenderer.cartonQuantity(product)}</td>
           <td style="padding: 14px;"><span class="tag" style="margin: 0; background: var(--mint); color: var(--coffee); font-size: 12px;">${product.material}</span></td>
           <td style="padding: 14px; color: var(--ink); font-size: 14px;">${product.shape}</td>
           <td style="padding: 14px; font-size: 13px; color: var(--muted);">${product.best_for}</td>

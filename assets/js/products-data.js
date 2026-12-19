@@ -213,8 +213,6 @@ const PRODUCTS = [
   },
   {
     sku: "SSM-028",
-    review_note: "Confirm pieces per carton and whether the quantity counts bodies, lids or complete sets.",
-    packing_review: true,
     name: "SSM-028 Clear Rectangular Box",
     category: "Rectangular",
     material: "PS",
@@ -225,7 +223,8 @@ const PRODUCTS = [
     // User-supplied catalogue table, PDF p.2; reviewed 2026-10-06. Not internal measurements.
     wholesale_moq: "5 cartons",
     carton_size_cm: "67 × 40 × 51 cm",
-    qty_per_ctn: 120,
+    // Current photo count confirmed by the owner on 2026-12-19. One set includes the box and matching lid.
+    qty_per_ctn: 183,
     best_for: "medium rectangular dessert box and cake packaging",
     custom_options: "Paper sleeves, logo stickers, ribbons, cocoa stencils",
     image: "assets/img/products/ssm-028-clear-rectangular-box-500ml.webp",
@@ -254,8 +253,6 @@ const PRODUCTS = [
   },
   {
     sku: "SSM-018",
-    review_note: "Confirm pieces per carton and whether the quantity counts bodies, lids or complete sets.",
-    packing_review: true,
     name: "SSM-018 Clear Square Box",
     category: "Square",
     material: "PS",
@@ -266,7 +263,8 @@ const PRODUCTS = [
     // User-supplied catalogue table, PDF p.2; reviewed 2026-10-06. Not internal measurements.
     wholesale_moq: "5 cartons",
     carton_size_cm: "67 × 40 × 45 cm",
-    qty_per_ctn: 144,
+    // Current photo count confirmed by the owner on 2026-12-19. One set includes the box and matching lid.
+    qty_per_ctn: 180,
     best_for: "medium square dessert box and tall tiramisu",
     custom_options: "Paper sleeves, logo stickers, ribbons, cocoa stencils",
     image: "assets/img/products/ssm-018-clear-square-box-500ml.webp",
@@ -284,7 +282,7 @@ const PRODUCTS = [
     capacity_ml: 1800,
     shape: "Rectangular",
     // User-supplied catalogue table, PDF p.6; reviewed 2026-10-06. Not internal measurements.
-    wholesale_moq: "500 pieces",
+    wholesale_moq: "500 sets",
     carton_size_cm: "61 × 40 × 35 cm",
     qty_per_ctn: 100,
     best_for: "medium tiramisu box and bakery takeaway",
