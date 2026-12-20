@@ -55,3 +55,22 @@
 
 /* Keep model annotations intact on the six new catalogue-image cards. */
 .resource-media--catalogue img{object-fit:contain;background:#080a0b}
+
+.resource-guides{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 22px;margin-top:18px;font:500 14px/1.6 var(--sans)}
+.resource-guides strong{font-weight:600}
+.resource-guides a,.resource-pagination a{color:var(--clay);font-weight:600}
+.resource-guides a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9e402a55}
+.resource-guides a:hover{text-decoration-color:currentColor}
+.resource-pagination{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font:600 14px/1.3 var(--sans)}
+.resource-pagination :is(a,span){display:inline-flex;justify-content:center;align-items:center;min-width:42px;min-height:42px;padding:0 10px;box-sizing:border-box;border-radius:9px}
+.resource-pagination a:hover{background:#faf2ec}
+.resource-pagination [aria-current]{background:var(--clay);color:#fff}
+.resource-pagination [aria-disabled]{color:var(--muted);opacity:.67}
+.resource-pagination [aria-hidden]{min-width:12px;padding:0}
+.resource-pagination a:focus-visible,.resource-guides a:focus-visible{outline:2px solid var(--clay);outline-offset:3px}
+@media(max-width:600px){
+ .resource-guides{gap:6px 16px;font-size:13px}
+ .resource-guides strong{flex-basis:100%}
+ .resource-pagination{gap:4px;font-size:13px}
+ .resource-pagination :is(a,span){min-width:38px;padding:0 6px}
+}

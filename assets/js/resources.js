@@ -1,51 +1,116 @@
 (() => {
+  // Shared by the static build and filtered results. Unfiltered pages work without JS.
+  const pageSize = 12;
+  const pathFor = n => n === 1 ? '/resources' : '/resources/page/' + n;
+  function range(n, total) {
+    if (!total) return '0 resources';
+    return 'Showing ' + ((n - 1) * pageSize + 1) + '–' + Math.min(n * pageSize, total)
+      + ' of ' + total + (total === 1 ? ' resource' : ' resources');
+  }
+  function pager(n, total) {
+    const last = Math.ceil(total / pageSize);
+    if (last < 2) return '';
+    const link = (i, label) => i < 1 || i > last
+      ? '<span aria-disabled="true">' + label + '</span>'
+      : '<a href="' + pathFor(i) + '">' + label + '</a>';
+    const items = [link(n - 1, '‹ Previous')];
+    for (let i = 1; i <= last; i++) {
+      if (last > 7 && i > 1 && i < last && Math.abs(i - n) > 1) {
+        if (i === 2 || i === n + 2) items.push('<span aria-hidden="true">…</span>');
+        continue;
+      }
+      items.push(i === n ? '<span aria-current="page">' + i + '</span>' : link(i, i));
+    }
+    return items.concat(link(n + 1, 'Next ›')).join('');
+  }
+  if (typeof document === 'undefined') {
+    module.exports = {pageSize, pathFor, range, pager};
+    return;
+  }
+
   const root = document.querySelector('.resources-page');
   if (!root) return;
-  const filters = root.querySelector('.resource-filters');
   const search = root.querySelector('#resource-search');
   const topics = [...root.querySelectorAll('.resource-topic-options input')];
-  const sortControls = root.querySelector('.resource-sort-controls');
   const sortButtons = [...root.querySelectorAll('[data-sort]')];
   const grid = root.querySelector('.resource-grid');
-  const cards = [...grid.querySelectorAll('.resource-card')];
   const count = root.querySelector('#resource-count');
   const empty = root.querySelector('.resource-empty');
-  const normalize = text => text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
-  const entries = cards.map((card, index) => ({
-    card, index, date: Date.parse(card.dataset.published),
-    topics: card.dataset.topics.split(' '),
-    text: normalize(card.querySelector('.resource-card-body').textContent)
-  }));
-  function filter() {
+  const nav = root.querySelector('.resource-pagination');
+  const normalize = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+  let index, revision = 0, oldest = false;
+
+  // Fetch the full catalogue only when searching, sorting or restoring a filter.
+  async function loadIndex() {
+    const response = await fetch(grid.dataset.index);
+    if (!response.ok) throw new Error('Resource index unavailable');
+    const template = document.createElement('template');
+    template.innerHTML = (await response.json()).join('');
+    return [...template.content.querySelectorAll('.resource-card')].map(card => ({
+      card, date: Date.parse(card.dataset.published),
+      topics: card.dataset.topics.split(' '),
+      text: normalize(card.querySelector('.resource-card-body').textContent)
+    }));
+  }
+  async function render(page = 1) {
+    const current = ++revision;
+    let entries;
+    try {
+      entries = await (index ||= loadIndex());
+    } catch {
+      if (current !== revision) return;
+      index = null;
+      count.textContent = 'Search unavailable. Please try again.';
+      return;
+    }
+    if (current !== revision) return;
     const selected = topics.filter(input => input.checked).map(input => input.value);
     const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
-    let visible = 0;
-    entries.forEach(entry => {
-      const matchesTopic = !selected.length || selected.some(topic => entry.topics.includes(topic));
-      entry.card.hidden = !matchesTopic || !words.every(word => entry.text.includes(word));
-      if (!entry.card.hidden) visible++;
-    });
-    count.textContent = `${visible} ${visible === 1 ? 'resource' : 'resources'}`;
-    empty.hidden = visible !== 0;
+    const matches = entries.filter(entry =>
+      (!selected.length || selected.some(t => entry.topics.includes(t))) &&
+      words.every(word => entry.text.includes(word)));
+    if (oldest) matches.sort((a,b) => a.date - b.date);
+    page = Math.min(page, Math.ceil(matches.length / pageSize) || 1);
+    grid.replaceChildren(...matches.slice((page - 1) * pageSize, page * pageSize).map(e => e.card));
+    count.textContent = range(page, matches.length);
+    empty.hidden = matches.length > 0;
+    sortButtons.forEach(btn => btn.setAttribute('aria-pressed', btn.dataset.sort === (oldest ? 'oldest' : 'recent')));
+    // Keep search state in the fragment so it survives Back without creating crawlable filters.
+    const params = new URLSearchParams();
+    if (words.length) params.set('q', search.value.trim());
+    selected.forEach(t => params.append('topic', t));
+    if (oldest) params.set('sort', 'oldest');
+    const suffix = params.size ? '#' + params.toString() : '';
+    nav.innerHTML = pager(page, matches.length);
+    nav.hidden = !nav.childElementCount;
+    nav.querySelectorAll('a').forEach(a => a.hash = suffix);
+    const url = pathFor(page) + location.search + suffix;
+    if (url !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', url);
   }
-  function sort(direction) {
-    sortButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.sort === direction)));
-    [...entries].sort((a, b) => (direction === 'recent' ? b.date - a.date : a.date - b.date) || a.index - b.index)
-      .forEach(entry => grid.append(entry.card));
+  function restore() {
+    const params = new URLSearchParams(location.hash.slice(1));
+    search.value = params.get('q') || '';
+    topics.forEach(t => t.checked = params.getAll('topic').includes(t.value));
+    oldest = params.get('sort') === 'oldest';
+    const page = Number(location.pathname.split('/').pop()) || 1;
+    if (oldest || search.value || topics.some(t => t.checked) || index) render(page);
   }
   function clear() {
     search.value = '';
-    topics.forEach(input => { input.checked = false; });
-    filter();
+    topics.forEach(input => input.checked = false);
+    render();
   }
-  search.addEventListener('input', filter);
-  topics.forEach(input => input.addEventListener('change', filter));
-  sortButtons.forEach(button => button.addEventListener('click', () => sort(button.dataset.sort)));
+  search.addEventListener('input', () => render());
+  topics.forEach(input => input.addEventListener('change', () => render()));
+  sortButtons.forEach(btn => btn.addEventListener('click', () => {
+    oldest = btn.dataset.sort === 'oldest';
+    render();
+  }));
   root.querySelector('#clear-resource-filters').addEventListener('click', clear);
   root.querySelector('#reset-resource-search').addEventListener('click', () => { clear(); search.focus(); });
-  sort('recent');
-  filter();
-  filters.hidden = false;
-  sortControls.hidden = false;
+  root.querySelector('.resource-filters').hidden = false;
+  root.querySelector('.resource-sort-controls').hidden = false;
   root.querySelector('.resources-layout').classList.add('is-interactive');
+  window.addEventListener('hashchange', restore);
+  restore();
 })();
