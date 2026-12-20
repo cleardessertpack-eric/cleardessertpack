@@ -28,9 +28,10 @@ const applyArticleEnquiryContext = () => {
     "product": "Single portions & sharing — tiramisu containers",
     "application": "Single-Serve vs Family-Size Tiramisu Containers for Bakeries",
     "fields": [
-      "Individual and sharing dessert dimensions and weights",
-      "Serving and carrying method",
-      "Candidate models and quantities by SKU",
+      "Individual and sharing dessert dimensions, including topping and board",
+      "Target net fill per pack and batch output",
+      "Serving method, shelf opening or carrier limits",
+      "Candidate models and complete plastic sets per model (one box and one matching lid per set)",
       "Destination country and postcode"
     ]
   },
