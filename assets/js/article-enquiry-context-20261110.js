@@ -117,10 +117,12 @@ const applyArticleEnquiryContext = () => {
     "product": "Tiramisu containers — cost comparison",
     "application": "How to Compare Tiramisu Container Costs per Complete Set",
     "fields": [
-      "Body and matching lid SKU",
-      "Quantity and counting unit",
-      "Current pieces or sets per carton",
-      "Destination and requested quote scope"
+      "Model and matching lid",
+      "Plastic sets needed per model (one box and one matching lid per set)",
+      "Oval glass dishes in pieces, if needed",
+      "Delivery country and postcode",
+      "Packing and delivery charges to include",
+      "Printed accessories and quantity per design, if needed"
     ]
   }
 ,
