@@ -161,7 +161,15 @@ const applyArticleEnquiryContext = () => {
     'how-to-choose-large-tiramisu-box': {
       product: 'PS and PET tiramisu container comparison',
       application: 'PS/PET container sample comparison',
-      fields: ['Candidate model and matching lid', 'Dessert size, topping height and filled weight', 'Storage and transport conditions', 'Quantity and destination postcode']
+      fields: [
+        "Candidate models and matching lid codes, if known",
+        "Body and lid material requirements or clear appearance only",
+        "Dessert dimensions, topping height and filled weight",
+        "Storage, display and transport conditions",
+        "Required documents and any recycled-content target by component",
+        "Sets per model (one box and one matching lid per set)",
+        "Destination country, postcode and required date"
+      ]
     },
     'custom-dessert-packaging-guide': {
       product: 'Tiramisu box paper sleeve or logo label',

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 370" width="400" height="370" role="img" aria-labelledby="title desc">
+ <title id="title">HK-21157 · 1800 ml PS · carrier check</title>
+ <desc id="desc">A 21 by 15 cm rectangular outline inside a 24 by 20 cm opening. Example only. The actual closed set and any handle still need measuring.</desc>
+ <rect x="1" y="1" width="398" height="368" rx="8" fill="#fafbf9" stroke="#e3e6e8" stroke-width="2"/>
+ <g font-family="Arial, Helvetica, sans-serif" fill="#382820" text-anchor="middle">
+ <text x="200" y="34" font-size="21" font-weight="bold">HK-21157 · 1800 ml PS</text>
+ <text x="200" y="60" font-size="15" fill="#576565">Carrier opening · 24 × 20 cm</text>
+ <rect x="95" y="123" width="210" height="150" rx="6" fill="#d5e5df" stroke="#2c585a" stroke-width="2.5"/>
+ <path d="M95 186H305M95 186l7 -4v8ZM305 186l-7 -4v8Z" stroke="#2c585a" stroke-width="1.5" fill="#2c585a"/>
+ <text x="200" y="174" text-anchor="middle" font-size="17" font-weight="bold">21 cm</text>
+ <path d="M248 123V273M248 123l-4 7h8ZM248 273l-4 -7h8Z" fill="#2c585a" stroke="#2c585a" stroke-width="1.5"/>
+ <text x="237" y="227" text-anchor="end" font-size="17" font-weight="bold">15 cm</text>
+ <rect x="80" y="98" width="240" height="200" fill="none" stroke="#42525a" stroke-width="2" stroke-dasharray="6 4"/>
+ <path d="M337 98V298M332 98h10M332 298h10" stroke="#42525a" stroke-width="1.5"/>
+ <text x="360" y="198" transform="rotate(-90 360 198)" font-size="16" fill="#42525a">20 cm</text>
+ <text x="200" y="346" font-size="18" font-weight="bold" fill="#2c585a">Room to check the closed set</text>
+ </g></svg>
