@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="326" viewBox="0 0 400 326" role="img" aria-labelledby="t d">
+<title id="t">A   /   Four layers</title><desc id="d">Illustration only. Red feet indicate where the weight of the upper packs reaches the lid below.</desc>
+<rect x="1" y="1" width="398" height="324" rx="10" fill="#f7f9f9" stroke="#d6e0e2"/>
+<g font-family="Arial, sans-serif" fill="#162b35"><text x="200" y="30" font-size="20" text-anchor="middle" font-weight="700" fill="#162b35">A   /   Four layers</text><text x="200" y="54" font-size="16" text-anchor="middle" font-weight="400" fill="#162b35">3 upper packs × 350 g = 1,050 g</text><g stroke="#34606c" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M86 76h228l-7 40h-214z" fill="#dcebee"/>
+ <rect x="81" y="70" width="238" height="7" fill="#fff" rx="2"/>
+ <path d="M97 116v4h20v-4M283 116v4h20v-4" fill="#b32632" stroke="none"/></g><text x="200" y="102.0" font-size="15" text-anchor="middle" font-weight="600" fill="#18333b">350 g</text><g stroke="#34606c" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M86 126h228l-7 40h-214z" fill="#dcebee"/>
+ <rect x="81" y="120" width="238" height="7" fill="#fff" rx="2"/>
+ <path d="M97 166v4h20v-4M283 166v4h20v-4" fill="#b32632" stroke="none"/></g><text x="200" y="152.0" font-size="15" text-anchor="middle" font-weight="600" fill="#18333b">350 g</text><g stroke="#34606c" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M86 176h228l-7 40h-214z" fill="#dcebee"/>
+ <rect x="81" y="170" width="238" height="7" fill="#fff" rx="2"/>
+ <path d="M97 216v4h20v-4M283 216v4h20v-4" fill="#b32632" stroke="none"/></g><text x="200" y="202.0" font-size="15" text-anchor="middle" font-weight="600" fill="#18333b">350 g</text><g stroke="#34606c" stroke-width="1.6" stroke-linejoin="round">
+ <path d="M86 226h228l-7 40h-214z" fill="#f6e7d5"/>
+ <rect x="81" y="220" width="238" height="7" fill="#fff" rx="2"/>
+ <path d="M97 266v4h20v-4M283 266v4h20v-4" fill="#5d737b" stroke="none"/></g><text x="200" y="252.0" font-size="15" text-anchor="middle" font-weight="600" fill="#18333b">Bottom pack</text><path d="M54 272H346" stroke="#34606c" stroke-width="4"/><path d="M107 200v13m-5 -5 5 5 5 -5" stroke-width="2.5" stroke="#b32632" fill="none"/><path d="M293 200v13m-5 -5 5 5 5 -5" stroke-width="2.5" stroke="#b32632" fill="none"/><text x="200" y="305" font-size="16" text-anchor="middle" font-weight="700" fill="#ab2430">Contact near the edges</text></g></svg>

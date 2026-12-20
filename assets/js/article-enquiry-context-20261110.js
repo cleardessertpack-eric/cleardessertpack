@@ -102,12 +102,14 @@ const applyArticleEnquiryContext = () => {
   },
   "stacking-filled-tiramisu-containers": {
     "product": "Tiramisu containers — filled-pack stacking",
-    "application": "How to Check Filled Tiramisu Containers for Stacking",
+    "application": "Stackable Tiramisu Containers: Filled-Pack Load Checks",
     "fields": [
-      "Body and matching lid reference",
-      "Filled mass per container",
-      "Stack arrangement, layers and duration",
-      "Quantity and destination postcode"
+      "Box model and matching lid reference",
+      "Gross mass per filled pack (g) and tallest topping height (mm)",
+      "Layers including bottom, support points and any divider or tray",
+      "Hold duration, storage conditions and first change observed",
+      "Complete plastic sets per model (one box and one matching lid per set)",
+      "Destination country, postcode and required sample date"
     ]
   },
   "tiramisu-containers-for-delivery": {

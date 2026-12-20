@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="338" viewBox="0 0 640 338" role="img" aria-labelledby="t d">
+<title id="t">Three height readings</title><desc id="d">The same visible lid point is 70 mm above the shelf before loading, 66 mm during the hold and 69 mm after unloading. Example only.</desc>
+<rect x="1" y="1" width="638" height="336" rx="10" fill="#f7f9f9" stroke="#d6e0e2"/>
+<g font-family="Arial, sans-serif" fill="#162b35"><text x="320" y="37" font-size="24" text-anchor="middle" font-weight="700" fill="#162b35">Track one point on the bottom pack</text><text x="115" y="76" font-size="19" text-anchor="middle" font-weight="600" fill="#162b35">Before</text><path d="M34 245h162" stroke="#395861" stroke-width="5"/>
+ <path d="M46 142L52 242H178L184 142Z" fill="#deebed" stroke="#355965" stroke-width="2"/>
+ <path d="M41 142Q115 142 189 142" fill="none" stroke="#234651" stroke-width="6"/>
+ <path d="M35 142h160" stroke="#829597" stroke-dasharray="5 3" stroke-width="1.8"/>
+ <path d="M115 245V142" stroke="#b32531" stroke-width="2.5"/>
+ <circle cx="115" cy="142" r="6" fill="#b32531"/><text x="115" y="275" font-size="21" text-anchor="middle" font-weight="700" fill="#ab2430">70 mm</text><text x="320" y="76" font-size="19" text-anchor="middle" font-weight="600" fill="#162b35">Under load</text><path d="M239 245h162" stroke="#395861" stroke-width="5"/>
+ <path d="M251 142L257 242H383L389 142Z" fill="#deebed" stroke="#355965" stroke-width="2"/>
+ <path d="M246 142Q320 188 394 142" fill="none" stroke="#234651" stroke-width="6"/>
+ <path d="M240 142h160" stroke="#829597" stroke-dasharray="5 3" stroke-width="1.8"/>
+ <path d="M320 245V165" stroke="#b32531" stroke-width="2.5"/>
+ <circle cx="320" cy="165" r="6" fill="#b32531"/><path d="M320 90v60m-9 -9 9 9 9 -9" fill="none" stroke="#b32531" stroke-width="4"/><text x="320" y="275" font-size="21" text-anchor="middle" font-weight="700" fill="#ab2430">66 mm</text><text x="525" y="76" font-size="19" text-anchor="middle" font-weight="600" fill="#162b35">After removal</text><path d="M444 245h162" stroke="#395861" stroke-width="5"/>
+ <path d="M456 142L462 242H588L594 142Z" fill="#deebed" stroke="#355965" stroke-width="2"/>
+ <path d="M451 142Q525 154 599 142" fill="none" stroke="#234651" stroke-width="6"/>
+ <path d="M445 142h160" stroke="#829597" stroke-dasharray="5 3" stroke-width="1.8"/>
+ <path d="M525 245V148" stroke="#b32531" stroke-width="2.5"/>
+ <circle cx="525" cy="148" r="6" fill="#b32531"/><text x="525" y="275" font-size="21" text-anchor="middle" font-weight="700" fill="#ab2430">69 mm</text><text x="320" y="315" font-size="16" text-anchor="middle" font-weight="400" fill="#162b35">Example readings from a fixed shelf • Shape change exaggerated</text></g></svg>
