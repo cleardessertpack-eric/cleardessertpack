@@ -6,10 +6,11 @@ const applyArticleEnquiryContext = () => {
     "product": "Filling & presentation — tiramisu containers",
     "application": "How to Fill Tiramisu Containers with Clean, Visible Layers",
     "fields": [
-      "Finished dessert dimensions and topping height",
-      "Direct-fill or inserted-portion process",
-      "Preferred body and matching lid",
-      "Order quantity and destination postcode"
+      "Direct filling or inserted portion, tool width and withdrawal path",
+      "Finished portion, board and decoration dimensions in mm",
+      "Where the first mark appears and the sample model tested",
+      "Quantity in complete plastic sets per model (one body and one matching lid per set)",
+      "Destination country and postcode"
     ]
   },
   "tiramisu-containers-250g-500g": {
