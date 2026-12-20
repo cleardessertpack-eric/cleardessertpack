@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 322" width="396" height="322" role="img" aria-labelledby="title desc">
+  <title id="title">SSM-028 with a square 9 cm board</title>
+  <desc id="desc">Top view. The solid line represents the 13 by 8.5 cm outside dimensions. The dashed square is a 9 by 9 cm board. The board exceeds the outside width by 5 mm in total. The inside base is unknown.</desc>
+  <rect width="396" height="322" fill="#fafbf9"/>
+  <rect x="1" y="1" width="394" height="320" rx="8" fill="none" stroke="#e3e6e8" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#32251f">
+    <text x="20" y="31" font-size="19" font-weight="700">SSM-028</text>
+    <text x="375" y="31" text-anchor="end" fill="#67594f" font-size="16">550 ml</text>
+    <rect id="outside" x="42" y="85" width="260" height="170" stroke="#263e46" stroke-width="2.5" fill="#eaf0f1"/>
+    <rect id="board" x="82" y="80" width="180" height="180" stroke="#9e402a" stroke-width="2.5" stroke-dasharray="7 4" fill="#fff5eb"/>
+    <path d="M82 80h180v5H82z M82 255h180v5H82z" fill="#bd472a"/>
+    <path d="M42 85H302 M42 255H302" stroke="#263e46" stroke-width="2.5"/>
+    <path d="M308 85H363 M308 255H363 M356 85v170" stroke="#627179" stroke-width="1.4" fill="none"/>
+    <path d="M356 85l-4 9h8z M356 255l-4 -9h8z" fill="#263e46"/>
+    <g text-anchor="middle">
+      <text x="172" y="164" font-size="23" font-weight="700" fill="#9e402a">9 × 9 cm</text>
+      <text x="172" y="191" font-size="17" fill="#9e402a">Rigid board</text>
+      <g transform="translate(356 170) rotate(-90)">
+        <rect x="-61" y="-14" width="122" height="28" fill="#fafbf9"/>
+        <text y="6" font-size="16" font-weight="700" fill="#263e46">8.5 cm outside</text>
+      </g>
+      <text x="198" y="301" font-weight="700" font-size="18" fill="#9e402a">Board is 5 mm too wide</text>
+    </g>
+  </g>
+</svg>
