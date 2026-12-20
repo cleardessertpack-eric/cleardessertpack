@@ -74,3 +74,7 @@
  .resource-pagination{gap:4px;font-size:13px}
  .resource-pagination :is(a,span){min-width:38px;padding:0 6px}
 }
+@media(max-width:319px){
+ .cdp-header .cdp-brand-logo{width:88px}
+ .cdp-header .cdp-actions>.cdp-primary{padding-inline:6px}
+}

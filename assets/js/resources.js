@@ -52,6 +52,33 @@
       text: normalize(card.querySelector('.resource-card-body').textContent)
     }));
   }
+  function syncPage(page, entries) {
+    const url = new URL(pathFor(page), document.querySelector('link[rel="canonical"]').href).href;
+    const title = document.title.replace(/ – Page \d+$/, '') + (page > 1 ? ' – Page ' + page : '');
+    document.title = title;
+    document.querySelector('link[rel="canonical"]').href = url;
+    document.querySelector('meta[property="og:url"]').content = url;
+    document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]').forEach(m => m.content = title);
+    const crumb = root.querySelector('.resources-breadcrumb');
+    crumb.innerHTML = '<a href="/">Home</a><span aria-hidden="true">/</span>' +
+      (page === 1 ? '<span aria-current="page">Resources</span>' :
+        '<a href="/resources">Resources</a><span aria-hidden="true">/</span><span aria-current="page">Page ' + page + '</span>');
+    document.querySelectorAll('script[type="application/ld+json"]').forEach(script => {
+      const data = JSON.parse(script.textContent);
+      if (data['@type'] === 'BreadcrumbList') {
+        data.itemListElement.length = 2;
+        if (page > 1) data.itemListElement.push({'@type':'ListItem',position:3,name:'Page '+page,item:url});
+      } else if (data['@type'] === 'CollectionPage') {
+        data.name = title;
+        data.url = url;
+        data.mainEntity.itemListElement = entries.slice((page-1)*pageSize, page*pageSize).map(({card}, i) => {
+          const a = card.querySelector('h2 a');
+          return {'@type':'ListItem',position:i+1,name:a.textContent,url:new URL(a.getAttribute('href'), url).href};
+        });
+      } else return;
+      script.textContent = JSON.stringify(data);
+    });
+  }
   async function render(page = 1) {
     const current = ++revision;
     let entries;
@@ -84,6 +111,7 @@
     nav.innerHTML = pager(page, matches.length);
     nav.hidden = !nav.childElementCount;
     nav.querySelectorAll('a').forEach(a => a.hash = suffix);
+    if (location.pathname !== pathFor(page)) syncPage(page, entries);
     const url = pathFor(page) + location.search + suffix;
     if (url !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', url);
   }
