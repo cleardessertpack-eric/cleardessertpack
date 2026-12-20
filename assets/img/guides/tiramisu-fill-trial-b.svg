@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310" role="img" aria-labelledby="title description">
+  <title id="title">Illustrative sample B · 500 g</title>
+  <desc id="description">Before closure the topping reaches 47 mm. The dashed line shows the hypothetical lid underside at 46 mm from the same base. Contact at the peak.</desc>
+  <rect width="400" height="310" fill="#fafbf9"/>
+  <rect x="1" y="1" width="398" height="308" rx="8" stroke="#e3e6e8" stroke-width="2" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#32251f">
+    <text x="20" y="31" font-size="19" font-weight="700">Sample B · 500 g</text>
+    <text x="380" y="31" text-anchor="end" fill="#65564d" font-size="15">Before closing</text>
+    <path d="M41 90H326L308 241H58Z" stroke="#50656b" stroke-width="2" fill="#e8efee"/>
+    <path d="M53 93H314L300 233H67Z" fill="white"/>
+    <path d="M65 120 Q100 116 138 118 C160 119 165 92 185 92 C207 92 213 121 243 117 Q272 114 300 120 L293 233H74Z" fill="#fff0d9" stroke="#caa37e" stroke-width="1.5"/>
+    <path d="M67 139H299L297 161H69Z M72 190H295L293 214H73Z" fill="#bd8658"/>
+    <path d="M67 139H299 M72 190H295" stroke="#84502e" stroke-width="3"/>
+    <path d="M65 120 Q100 116 138 118 C160 119 165 92 185 92 C207 92 213 121 243 117 Q272 114 300 120" stroke="#77503a" stroke-width="3" fill="none"/>
+    <path d="M25 95H337" stroke="#344e55" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="26" y="79" font-size="15" fill="#263e46">Lid at 46 mm</text>
+    <path d="M185 90L214 69H298" stroke="#9e402a" stroke-width="1.6" fill="none"/><circle cx="185" cy="92" r="3" fill="#9e402a"/>
+    <text x="298" y="62" text-anchor="end" fill="#9e402a" font-size="16" font-weight="700">47 mm peak</text>
+    <path d="M317 92H358 M302 233H358 M352 92V233" stroke="#657278" stroke-width="1.5" fill="none"/>
+    <g transform="translate(352 162.5) rotate(-90)">
+      <rect x="-37" y="-12" width="74" height="24" fill="#fafbf9"/>
+      <text y="5" fill="#263e46" font-size="16" text-anchor="middle">47 mm</text>
+    </g>
+    <text x="200" y="263" text-anchor="middle" font-size="14" fill="#52656a">Inside base · 0 mm</text>
+    <text x="200" y="293" text-anchor="middle" font-size="19" fill="#9e402a" font-weight="700">Contact at the peak</text>
+  </g>
+</svg>

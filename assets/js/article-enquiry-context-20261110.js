@@ -16,10 +16,12 @@ const applyArticleEnquiryContext = () => {
     "product": "Portion weight — tiramisu containers",
     "application": "250g and 500g Tiramisu Containers: Choose by Filled Weight",
     "fields": [
-      "Target dessert-only weight and recipe version",
-      "Finished dimensions and topping height",
-      "Candidate model and matching lid",
-      "Order quantity and destination postcode"
+      "Target net dessert weight (g) and recipe version",
+      "Direct fill or slice on a board",
+      "Finished dimensions including board and highest topping",
+      "Candidate box and matching lid version, if known",
+      "Sets needed per model (one box and one matching lid per set)",
+      "Delivery country, postcode and required date"
     ]
   },
   "single-serve-vs-family-tiramisu-containers": {
