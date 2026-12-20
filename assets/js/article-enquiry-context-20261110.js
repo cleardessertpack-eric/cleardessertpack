@@ -88,10 +88,11 @@ const applyArticleEnquiryContext = () => {
     "product": "Tiramisu containers — refrigerated display",
     "application": "Tiramisu Containers for Refrigerated Display: Lid Fit and Condensation Checks",
     "fields": [
-      "Body and matching lid reference",
-      "Dessert and topping height",
-      "Display and storage workflow",
-      "Quantity and destination postcode"
+      "Body and matching lid reference, topping height",
+      "Stage and surface where moisture first appeared",
+      "Display conditions, label or sleeve and handling route",
+      "Quantity in complete plastic sets (one body and one matching lid per set)",
+      "Destination country, postcode and sample deadline"
     ]
   },
   "tiramisu-container-lid-not-closing": {
