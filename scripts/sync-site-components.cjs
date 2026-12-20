@@ -27,6 +27,13 @@ for (const route of pages) {
   const formId = form ? (form[0].match(/\bid="([^"]+)"/)?.[1] || 'quoteForm') : null;
   if (form) {
     let markup = templates[route === '/' ? 'inquiry-form-compact' : route === '/contact' ? 'inquiry-form-contact' : 'inquiry-form'].replaceAll('{{FORM_ID}}', formId);
+    // Keep the branding page's set and dish options in the shared form shell.
+    if (route === '/custom-branding') {
+      const quantity = /<select\b[^>]*\bname="quantity"[^>]*>[\s\S]*?<\/select>/;
+      const choices = form[0].match(quantity)?.[0];
+      if (!choices || !quantity.test(markup)) throw new Error('Missing branding quantity field');
+      markup = markup.replace(quantity, () => choices);
+    }
     html = replaceComponent(html, 'inquiry-form', /<form\b[^>]*\bdata-inquiry-form[^>]*>[\s\S]*?<\/form>/, markup);
     forms++;
   }

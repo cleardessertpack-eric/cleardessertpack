@@ -1,6 +1,34 @@
 (() => {
   const page = document.querySelector('.branding-page');
   if (!page) return;
+  // main.js initializes URL-prefilled products and the shared FAQ buttons first.
+  document.addEventListener('DOMContentLoaded', () => {
+    const form = page.querySelector('[data-inquiry-form]');
+    const { product, quantity, message } = form.elements;
+    const choices = Array.from(quantity.querySelectorAll('option[data-glass]'),
+      option => ({ option, plastic: option.textContent }));
+    function syncUnits() {
+      const glass = product.value === 'Oval glass dish';
+      for (const { option, plastic } of choices) {
+        // Each option submits its visible text, including the quantity unit.
+        option.textContent = glass ? option.dataset.glass : plastic;
+      }
+      message.placeholder = glass
+        ? 'Dish size, number of dishes, cover if needed, design quantities and postcode'
+        : 'Box model, sets per model, accessory and quantity per design, colors and postcode';
+    }
+    syncUnits();
+    product.addEventListener('change', syncUnits);
+    form.addEventListener('reset', () => queueMicrotask(syncUnits));
+    window.addEventListener('pageshow', syncUnits);
+    page.querySelectorAll('.faq-q').forEach(button => {
+      button.addEventListener('click', () => {
+        const open = button.closest('.faq-item').classList.contains('open');
+        button.setAttribute('aria-expanded', String(open));
+      });
+    });
+  }, { once: true });
+
   const cards = Array.from(page.querySelectorAll('.branding-gallery-card'));
   const filters = page.querySelector('.branding-filters');
   const count = page.querySelector('#branding-gallery-count');
