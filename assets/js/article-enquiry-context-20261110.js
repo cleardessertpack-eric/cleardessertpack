@@ -189,7 +189,7 @@ const applyArticleEnquiryContext = () => {
     'how-to-use-acrylic-cocoa-stencils': {
       product: 'Tiramisu cocoa stencil and container',
       application: 'Cocoa stencil with tiramisu container',
-      fields: ['Artwork and dessert surface dimensions', 'Selected body and matching lid', 'Stencil quantity and intended service process', 'Destination postcode and sample requirement']
+      fields: ["Exact text, artwork revision and preferred contrast (dark or light letters)", "Visible dessert area and design size in mm", "Box and matching lid, quantity in complete sets", "Stencil copies per design and number of workstations", "Event date, sample deadline, destination country and postcode"]
     }
   };
   const slug = new URLSearchParams(window.location.search).get('guide');
