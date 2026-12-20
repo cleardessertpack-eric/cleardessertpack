@@ -112,12 +112,14 @@ const applyArticleEnquiryContext = () => {
   },
   "tiramisu-containers-for-delivery": {
     "product": "Tiramisu containers — delivery packaging",
-    "application": "Tiramisu Containers for Delivery: A Filled-Pack Trial Guide",
+    "application": "Tiramisu Containers for Delivery: Filled-Pack Trial Guide",
     "fields": [
-      "Body and lid reference",
-      "Dessert dimensions and filled weight",
-      "Carrier or outer packing and delivery workflow",
-      "Quantity and destination postcode"
+      "Box model and matching lid reference",
+      "Dessert dimensions and filled pack mass",
+      "Carrier opening and clear base dimensions, supports or dividers",
+      "Bag or tote, drop sequence and first issue observed, if any",
+      "Complete plastic sets per model (one box and one matching lid per set)",
+      "Delivery country, postcode and required sample date"
     ]
   },
   "tiramisu-container-cost-per-set": {

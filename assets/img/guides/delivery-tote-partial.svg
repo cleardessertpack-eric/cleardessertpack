@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="324" viewBox="0 0 400 324" role="img" aria-labelledby="t d">
+ <title id="t">After the first stop · 2 sets</title><desc id="d">Top view, 2 packs of 120 by 62 mm in a 250 by 135 mm tote. A 4 mm strip separates the columns. Each lane has 73 mm of unused depth.</desc>
+ <rect x="1" y="1" width="398" height="322" rx="10" fill="#f6f8f8" stroke="#dce4e6"/>
+ <g font-family="Arial, sans-serif" fill="#162b35"><text x="20" y="30" font-size="19" font-weight="700">After the first stop</text><text x="380" y="30" text-anchor="end" font-size="15">2 sets</text>
+ <path d="M33 70v-7h334v7" stroke="#677c83" fill="none"/><rect x="131" y="51" width="138" height="20" fill="#f6f8f8"/>
+ <text x="200" y="67" text-anchor="middle" font-size="14">250 mm inside</text>
+ <g transform="translate(34 78) scale(1.328)">
+ <rect width="250" height="135" fill="white" stroke="#162b35" stroke-width="2"/>
+ <rect x="123" width="4" height="135" fill="#455d66"/><rect x="1.5" y="0.4" width="120" height="61.2" rx="6" stroke="#32616c" fill="#d6e7e9" stroke-width="0.8"/><text x="61.5" y="29" text-anchor="middle" font-weight="bold" font-size="13">A1</text><text x="61.5" y="44" text-anchor="middle" font-size="10.5">120 × 62 mm</text><rect x="0.0" y="62" width="123" height="73" fill="#f8d9d4"/><text x="61.5" y="102" text-anchor="middle" font-size="12" fill="#9e2630">73 mm free</text><rect x="128.5" y="0.4" width="120" height="61.2" rx="6" stroke="#32616c" fill="#d6e7e9" stroke-width="0.8"/><text x="188.5" y="29" text-anchor="middle" font-weight="bold" font-size="13">A2</text><text x="188.5" y="44" text-anchor="middle" font-size="10.5">120 × 62 mm</text><rect x="127.0" y="62" width="123" height="73" fill="#f8d9d4"/><text x="188.5" y="102" text-anchor="middle" font-size="12" fill="#9e2630">73 mm free</text></g><rect x="34" y="277" width="13" height="13" fill="#f8d9d4" stroke="#c53438"/>
+ <text x="56" y="289" font-size="15" font-weight="bold">Unused depth per lane</text>
+ <text x="56" y="310" font-size="15">135 − 62 = 73 mm</text></g></svg>
