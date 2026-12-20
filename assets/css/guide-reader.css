@@ -71,7 +71,7 @@
 .reader-adjacent{display:flex;justify-content:space-between;gap:28px;margin:25px 0 0}
 .reader-adjacent a{font:600 15px/1.5 var(--sans);max-width:47%;text-decoration:none}
 .reader-adjacent [rel=next]{margin-left:auto;text-align:right}
-.reader-adjacent span{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}
+.reader-adjacent span{display:block;color:var(--clay);font-size:15px;margin-bottom:4px}
 .reader-thumb{display:block;overflow:hidden;aspect-ratio:16/9}
 .reader-thumb img{display:block;width:100%;height:100%;object-fit:cover}
 .cdp-article .guide-related h3{font-size:19px;line-height:1.34}
@@ -97,6 +97,13 @@
  .reader-bio{display:block}
  .reader-monogram{width:54px;font-size:30px;float:left;margin-right:14px}
  .reader-bio h3{min-height:54px;margin-bottom:14px;flex-wrap:wrap;gap:8px}
- .reader-adjacent{display:grid;gap:18px}
+ .reader-adjacent{gap:8px}
  .reader-adjacent a{max-width:100%}
+ .reader-adjacent span{font-size:14px}
+}
+
+@media(min-width:581px) and (max-width:800px){
+ .cdp-article .guide-related .guide-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cdp-article .guide-products .guide-card-grid:has(> :nth-child(3)){grid-template-columns:repeat(3,minmax(0,1fr))}
+ .cdp-article .guide-hero-photo{max-width:none}
 }

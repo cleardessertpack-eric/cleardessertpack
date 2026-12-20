@@ -37,7 +37,7 @@ for (const route of pages) {
     html = replaceComponent(html, 'inquiry-form', /<form\b[^>]*\bdata-inquiry-form[^>]*>[\s\S]*?<\/form>/, markup);
     forms++;
   }
-  const quoteHref = compactArticleRoutes.has(route) ? '#quoteForm' : formId ? `#${formId}` : '/contact#contact-inquiry-form';
+  const quoteHref = html.includes('<main class="cdp-article"') || compactArticleRoutes.has(route) ? '#quoteForm' : formId ? `#${formId}` : '/contact#contact-inquiry-form';
   let header = templates['site-header'].replaceAll('{{QUOTE_HREF}}', quoteHref);
   // The homepage has its own payment terms. Keep all navigation shared.
   if (route === '/') {

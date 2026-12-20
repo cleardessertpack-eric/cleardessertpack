@@ -40,7 +40,7 @@ const author = `<section id="about-lucy" class="reader-author" aria-labelledby="
 function adjacent(item, direction) {
   if (!item) return '';
   const prev = direction === 'prev';
-  return `<a rel="${direction}" href="${item.route}"><span>${prev ? '← Previous post' : 'Next post →'}</span>${item.title}</a>`;
+  return `<a rel="${direction}" href="${item.route}" title="${attr(item.title)}"><span>${prev ? '← Previous post' : 'Next post →'}</span></a>`;
 }
 for (const [i,guide] of list.entries()) {
   let {html,file,title} = guide;
