@@ -144,7 +144,14 @@ const applyArticleEnquiryContext = () => {
     'how-to-test-tiramisu-packaging-samples': {
       product: 'Tiramisu packaging sample review',
       application: 'Filled sample and lid fit approval',
-      fields: ['Container body and matching lid SKU', 'Finished dessert dimensions and filled weight', 'Storage, carrying and stack conditions', 'Sample quantity and destination postcode']
+      fields: [
+        "Box model and matching lid version, if known",
+        "Dessert dimensions including board, peak height and net weight",
+        "Storage, stacking and delivery conditions",
+        "Sample sets needed per model (one box and one matching lid per set)",
+        "Open fit or document questions and sample ID, if any",
+        "Delivery country, postcode and required date"
+      ]
     },
     'eco-friendly-dessert-containers-bulk': {
       product: 'Tiramisu container material review',

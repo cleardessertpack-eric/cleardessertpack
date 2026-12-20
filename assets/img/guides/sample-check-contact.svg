@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 285" width="400" height="285" role="img" aria-labelledby="title desc">
+ <title id="title">Filled set · topping contact</title><desc id="desc">Both edges appear seated, yet cream has touched the inside of the lid. Schematic only.</desc>
+ <rect x="1" y="1" width="398" height="283" rx="8" fill="#fafbf9" stroke="#e3e6e8" stroke-width="2"/>
+ <g font-family="Arial, Helvetica, sans-serif" fill="#39251e">
+ <text x="22" y="36" font-weight="bold" font-size="21">Filled set · topping contact</text>
+ <path fill="#e4eef0" fill-opacity=".5" stroke="#35565b" stroke-width="2.5" d="M46 142H62L77 221Q78 226 84 226H316Q322 226 323 221L338 142H354V148H343L328 223Q327 232 317 232H83Q73 232 72 223L57 148H46Z"/>
+ <path d="M28 236H372" stroke="#a2afae" stroke-width="1.6"/>
+ <path d="M80 222L68 158Q75 139 95 143T135 140Q148 136 161 143Q176 147 187 127Q193 113 208 113H228Q244 113 253 130Q267 151 284 141Q315 126 332 155L320 222Z" fill="#f7deb2" stroke="#b18355" stroke-width="2"/>
+ <path d="M70 165H330L327 180H73ZM76 199H324L321 214H79Z" fill="#a16b46"/>
+ <path d="M39 150V135H54L67 110Q69 106 75 106H325Q331 106 333 110L346 135H361V150H354V142H341L327 113H73L59 142H46V150Z" fill="#d5e6e9" stroke="#35565b" stroke-width="2.5" stroke-linejoin="round"/>
+ <path d="M204 113H231M218 113L240 76H261" stroke="#9e402a" stroke-width="2.6" fill="none"/><circle cx="218" cy="113" r="4" fill="#9e402a"/>
+ <text x="266" y="81" font-weight="bold" font-size="16" fill="#9e402a">Contact</text>
+ <text x="200" y="265" text-anchor="middle" font-size="16" fill="#35565b">Reopen and inspect the underside.</text>
+ </g></svg>
