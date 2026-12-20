@@ -38,10 +38,12 @@ const applyArticleEnquiryContext = () => {
     "product": "Empty packaging storage — tiramisu containers",
     "application": "How to Store Empty Tiramisu Containers Before Filling",
     "fields": [
-      "Body and matching lid references",
-      "Current packing and storage or handling issue",
-      "Affected quantity and batch if relevant",
-      "Order quantity and destination postcode"
+      "Box model and matching lid reference",
+      "Complete plastic sets per model (one box and one matching lid per set)",
+      "Carton dimensions, sets per carton or inner packing details needed",
+      "Shelf opening or handling constraints, if relevant",
+      "Affected quantity, component lot and storage issue, if applicable",
+      "Destination country and postcode"
     ]
   },
   "tiramisu-container-inventory-reorder": {
