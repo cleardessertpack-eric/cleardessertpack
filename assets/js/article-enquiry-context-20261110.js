@@ -58,10 +58,12 @@ const applyArticleEnquiryContext = () => {
     "product": "Distributor sourcing — tiramisu containers",
     "application": "Tiramisu Packaging for Distributors: Build a Starter Range",
     "fields": [
-      "Trade customer types and requested portion formats",
-      "Candidate models and opening quantities",
-      "Preferred resale unit and matching lid",
-      "Destination country and postcode"
+      "Trade customer types and portion formats",
+      "Candidate models and matching lids",
+      "Weekly sets and opening cartons per model",
+      "Resale unit and sample requirements",
+      "Packed dimensions, gross weight and mix options to confirm",
+      "Delivery country, postcode and required date"
     ]
   },
   "glass-vs-plastic-tiramisu-containers": {

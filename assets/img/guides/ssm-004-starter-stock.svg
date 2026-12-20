@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" width="400" height="264" role="img" aria-labelledby="title description">
+<title id="title">SSM-004 opening stock at 100 sets per week</title>
+<desc id="description">Order again after 1 week at steady demand. Four weeks of use and one week of reserve remain. This is an example.</desc>
+<rect width="400" height="264" rx="8" fill="#fafbf9"/>
+<rect x="1" y="1" width="398" height="262" rx="8" stroke="#e3e6e8" stroke-width="2" fill="none"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#39251e">
+<text x="24" y="37" font-weight="bold" font-size="22">SSM-004 · 600 sets</text>
+<text x="24" y="63" font-size="16" fill="#566365">Each block covers one week · 100 sets</text>
+<text x="85" y="104" font-size="17" font-weight="bold" fill="#9e402a">Reorder at 500 sets</text>
+<path d="M75 95v76" stroke="#9e402a" stroke-width="2"/><circle cx="75" cy="95" r="4" fill="#9e402a"/>
+<rect x="28" y="120" width="44" height="44" rx="4" fill="#9e402a"/><text x="50" y="148" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<rect x="78" y="120" width="44" height="44" rx="4" fill="#2c585a"/><text x="100" y="148" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<rect x="128" y="120" width="44" height="44" rx="4" fill="#2c585a"/><text x="150" y="148" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<rect x="178" y="120" width="44" height="44" rx="4" fill="#2c585a"/><text x="200" y="148" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+<rect x="228" y="120" width="44" height="44" rx="4" fill="#2c585a"/><text x="250" y="148" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
+<rect x="278" y="120" width="44" height="44" rx="4" fill="#eedcb8"/><text x="300" y="148" font-size="18" text-anchor="middle" fill="#39251e" font-weight="bold">6</text>
+<rect x="24" y="188" width="13" height="13" rx="3" fill="#9e402a"/><text x="43" y="200" font-size="15">Before order</text>
+<rect x="161" y="188" width="13" height="13" rx="3" fill="#2c585a"/><text x="180" y="200" font-size="15">Lead time</text>
+<rect x="282" y="188" width="13" height="13" rx="3" fill="#eedcb8"/><text x="301" y="200" font-size="15">Reserve</text>
+<path d="M24 216H376" stroke="#dbddda"/><text x="24" y="242" font-weight="bold" font-size="16">End of week 1 · 5 weeks left in stock</text></g></svg>
