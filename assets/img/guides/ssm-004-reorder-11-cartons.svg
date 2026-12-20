@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 302" width="400" height="302" role="img" aria-labelledby="title desc">
+ <title id="title">11 cartons · 4,100 complete sets</title>
+ <desc id="desc">With no intervening use, 4,600 bodies and 4,100 matching lids form 4,100 sets. 500 bodies remain unmatched. 100 sets above target.</desc>
+ <rect x="1" y="1" width="398" height="300" rx="8" fill="#fafbf9" stroke="#e3e6e8" stroke-width="2"/>
+ <g font-family="Arial, Helvetica, sans-serif" fill="#39251e">
+ <text x="23" y="36" font-size="22" font-weight="bold">11 cartons · 2,200 sets added</text>
+ <text x="304" y="76" text-anchor="middle" fill="#6b4735" font-size="16" font-weight="bold">4,000 target</text>
+ <text x="23" y="97" font-size="17">Bodies · 4,600</text>
+  <rect x="24" y="109" width="350" height="24" rx="3" fill="#e8ebe9"/>
+  <rect x="24" y="109" width="287.0" height="24" fill="#2c585a"/>
+  <rect x="311.0" y="109" width="35.0" height="24" fill="#daa96e"/><text x="23" y="168" font-size="17">Lids · 4,100</text>
+  <rect x="24" y="180" width="350" height="24" rx="3" fill="#e8ebe9"/>
+  <rect x="24" y="180" width="287.0" height="24" fill="#2c585a"/>
+  
+ <path d="M304 84V212" stroke="#39251e" stroke-width="4" stroke-dasharray="5 3" />
+ <path d="M304 84V212" stroke="#fff" stroke-width="1.3" stroke-dasharray="5 3" />
+ <rect x="24" y="226" width="14" height="14" rx="2" fill="#2c585a"/>
+ <text x="45" y="239" font-size="15">Matched</text>
+ <rect x="134" y="226" width="14" height="14" rx="2" fill="#daa96e"/>
+ <text x="155" y="239" font-size="15">500 unmatched bodies</text>
+ <path d="M24 254H376" stroke="#dcdedc"/>
+ <text x="200" y="282" text-anchor="middle" font-size="18" font-weight="bold" fill="#2c585a">4,100 sets · 100 sets above target</text>
+ </g></svg>

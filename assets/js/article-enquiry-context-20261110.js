@@ -48,10 +48,12 @@ const applyArticleEnquiryContext = () => {
     "product": "Inventory & replenishment — tiramisu containers",
     "application": "Tiramisu Container Inventory: When to Reorder Bodies and Lids",
     "fields": [
-      "Body and matching lid references",
-      "Usable component stock and required quantities",
-      "Counting units and confirmed carton quantities",
-      "Destination postcode and required delivery window"
+      "Box model and approved matching lid reference",
+      "Free bodies and matching lids after holds and reservations, if relevant",
+      "Replenishment quantity in complete sets or full cartons per model",
+      "Sets per carton to confirm (one box and one matching lid per set)",
+      "Delivery country, postcode and required usable date",
+      "Earliest quantity needed and any split delivery dates"
     ]
   },
   "tiramisu-packaging-distributor-starter-range": {
