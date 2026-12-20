@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">OGBD-4L in a 30 × 22 cm tray compartment</title>
+  <desc id="desc">Top view of a rectangular compartment with straight walls. The dish length extends beyond the 37.2 cm diagonal of the compartment. The dish cannot lie flat here.</desc>
+  <rect width="400" height="320" fill="#fafbf9"/>
+  <rect x="1" y="1" width="398" height="318" rx="8" fill="none" stroke="#e3e6e8" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#32251f">
+    <text x="20" y="30" font-size="19" font-weight="700">OGBD-4L</text>
+    <text x="380" y="30" text-anchor="end" font-size="16" fill="#665b51">Glass dish · 4 L</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#263e46" text-anchor="middle">
+    <rect x="65" y="64" width="270" height="198" fill="#eaf0f1" stroke="#263e46" stroke-width="2.5"/>
+    <text x="200" y="54" font-size="16">30 cm clear</text>
+    <text transform="translate(51 163) rotate(-90)" font-size="16">22 cm clear</text>
+    <g transform="translate(200 163) rotate(-36.25384)">
+      <path d="M-176.4 0H176.4" stroke="#9e402a" stroke-width="4"/>
+      <path d="M-176.4 -8v16M176.4 -8v16" stroke="#9e402a" stroke-width="3"/>
+      <path d="M-167.41 0h334.82" stroke="#fff8f4" stroke-width="1" stroke-dasharray="4 5"/>
+      <text y="-13" fill="#92371f" font-size="18" font-weight="700">39.2 cm dish length</text>
+      <text y="26" font-size="17" font-weight="600">37.2 cm diagonal</text>
+    </g>
+    <text x="200" y="298" font-weight="700" font-size="18" fill="#92371f">Too long at any angle</text>
+  </g>
+</svg>

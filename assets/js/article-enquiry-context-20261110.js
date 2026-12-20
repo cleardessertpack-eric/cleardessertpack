@@ -64,13 +64,14 @@ const applyArticleEnquiryContext = () => {
   },
   "glass-vs-plastic-tiramisu-containers": {
     "product": "Tiramisu containers — material selection",
-    "application": "Glass vs Plastic Tiramisu Containers: Choosing for Bakery Sales",
+    "application": "Glass vs Plastic Tiramisu Containers: Buyer Guide",
     "fields": [
-      "Selected plastic or glass model and matching cover",
-      "Dessert dimensions and filled weight",
-      "Table service, takeaway or reuse process",
-      "Order quantity and counting unit",
-      "Destination country and postcode"
+      "Glass dish model and pieces needed, with any cover requested separately",
+      "Plastic model and complete sets needed (one box and one matching lid per set)",
+      "Dessert dimensions and net weight",
+      "Clear length × width × height inside the carrier",
+      "Service route and return deadline, if applicable",
+      "Delivery country, postcode and required date"
     ]
   },
   "tiramisu-containers-refrigerated-display": {

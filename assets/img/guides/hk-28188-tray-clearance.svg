@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">HK-28188 in a 30 × 22 cm tray compartment</title>
+  <desc id="desc">Top view of a rectangular compartment with straight walls. The listed outside dimensions fall inside the compartment. Check the closed lid, grip and support on a sample.</desc>
+  <rect width="400" height="320" fill="#fafbf9"/>
+  <rect x="1" y="1" width="398" height="318" rx="8" fill="none" stroke="#e3e6e8" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#32251f">
+    <text x="20" y="30" font-size="19" font-weight="700">HK-28188</text>
+    <text x="380" y="30" text-anchor="end" font-size="16" fill="#665b51">PS box · 4 L</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#263e46" text-anchor="middle">
+    <rect x="65" y="64" width="270" height="198" fill="#eaf0f1" stroke="#263e46" stroke-width="2.5"/>
+    <text x="200" y="54" font-size="16">30 cm clear</text>
+    <text transform="translate(51 163) rotate(-90)" font-size="16">22 cm clear</text>
+    <rect x="74" y="82" width="252" height="162" rx="0" fill="#fff6ed" stroke="#9e402a" stroke-width="2.5" stroke-dasharray="7 4"/>
+    <text x="200" y="158" fill="#92371f" font-size="22" font-weight="700">28 × 18 cm</text>
+    <text x="200" y="182" fill="#92371f" font-size="16">Box outline</text>
+    <text x="200" y="298" font-weight="700" font-size="18" fill="#92371f">Try a filled sample</text>
+  </g>
+</svg>
