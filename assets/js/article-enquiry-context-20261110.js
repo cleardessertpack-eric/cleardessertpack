@@ -132,7 +132,7 @@ const applyArticleEnquiryContext = () => {
     'tiramisu-container-wholesale-buying-guide': {
       product: 'Wholesale tiramisu container order',
       application: 'Wholesale tiramisu container procurement',
-      fields: ['Body and matching lid SKU for each model', 'Quantity by SKU and unit (bodies / lids / complete sets)', 'Destination country and postcode', 'Required delivery window', 'Sample approval requirements']
+      fields: ['Model or finished dessert dimensions', 'Plastic sets per model (1 box and 1 matching lid per set)', 'Oval glass dishes in pieces, if needed', 'Printed accessories and quantity per design, if needed', 'Destination country, postcode and required arrival date', 'Sample and document requirements']
     },
     'how-to-test-tiramisu-packaging-samples': {
       product: 'Tiramisu packaging sample review',
