@@ -14,7 +14,15 @@ document.addEventListener('DOMContentLoaded', function () {
       if (visible) shown += originals.get(group).length;
     });
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.materialFilter === material)));
-    count.textContent = shown + (shown === 1 ? ' model' : ' models');
+    count.textContent = shown + (shown === 1 ? ' option' : ' options');
+    // Only the four clasp tins lack listed volumes. Leave every material in its own group.
+    for (const option of sort.options) {
+      if (option.value.startsWith('capacity-')) option.disabled = material === 'tin';
+    }
+    if (material === 'tin' && sort.value.startsWith('capacity-')) {
+      sort.value = 'featured';
+      sortCards('featured');
+    }
   }
   function sortCards(value) {
     groups.forEach(group => {
@@ -28,6 +36,22 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
   buttons.forEach(button => button.addEventListener('click', () => filter(button.dataset.materialFilter)));
+  // A link to a previously filtered-out group or card must reveal its destination.
+  function revealTarget() {
+    const target = document.getElementById(location.hash.slice(1));
+    const group = target?.closest('.product-index-group');
+    if (group?.hidden) {
+      filter(group.dataset.group);
+      target.scrollIntoView({ block: 'start' });
+    }
+  }
+  window.addEventListener('hashchange', revealTarget);
+  document.querySelectorAll('.category-buying-content a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => {
+      const group = document.getElementById(link.hash.slice(1))?.closest('.product-index-group');
+      if (group?.hidden) filter(group.dataset.group);
+    });
+  });
   sort.addEventListener('change', () => sortCards(sort.value));
   views.forEach(button => button.addEventListener('click', () => {
     const mode = button.dataset.view;

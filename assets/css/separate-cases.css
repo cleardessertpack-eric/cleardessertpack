@@ -1,0 +1,17 @@
+#separate-case-orders { scroll-margin-top:110px; overflow-wrap:anywhere }
+#separate-case-orders summary { cursor:pointer; color:var(--ink); font:700 17px/1.45 var(--sans) }
+#separate-case-orders summary::marker { color:var(--clay) }
+#separate-case-orders[open] summary { margin-bottom:15px }
+#case-tool .case-actions { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px }
+#case-tool button { cursor:pointer; font:600 14px/1.3 var(--sans); color:var(--clay); background:#fff; border:1px solid var(--line); border-radius:7px; min-height:44px; padding:10px 15px }
+#case-tool button:hover { border-color:var(--clay) }
+#case-tool .case-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); gap:12px }
+#case-tool .cdp-field { display:flex; flex-direction:column; min-width:0; justify-content:flex-end }
+#case-tool label { font:600 14px/1.45 var(--sans); color:var(--ink) }
+#case-tool input { min-width:0; width:100%; background:white; font:500 16px/1.35 var(--sans) }
+#case-tool input[aria-invalid="true"] { border-color:var(--clay) }
+#case-tool .case-note { margin:18px 0 12px; font:400 15px/1.6 var(--sans) }
+#case-result { display:grid; gap:4px; margin-top:18px; padding-top:16px; border-top:1px solid var(--line); font:400 16px/1.5 var(--sans) }
+#case-result :empty { display:none }
+#case-sets { font-size:18px; color:var(--clay) }
+#case-total { font-weight:600 }

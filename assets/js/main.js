@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const floatingWhatsApp = floatingLinks.shift() || document.createElement("a");
   floatingLinks.forEach((link) => link.remove());
 
-  // Carry only recognised metal catalogue selections to WhatsApp, never arbitrary query text.
+  // Limit direct enquiry links to known catalogue selections. No buyer input is copied.
   const quoteParams = new URLSearchParams(window.location.search);
   const detailQuote = document.querySelector("main.metal-detail a[data-metal-quote]");
   const metalSelection = detailQuote ? new URL(detailQuote.href).searchParams.get("product") :
@@ -86,19 +86,23 @@ document.addEventListener("DOMContentLoaded", function () {
     "Metal tiramisu tin with clasp lid and fitted insert",
     "Metal tiramisu gift tin with custom printed sleeve",
     "Rectangular aluminum foil tiramisu tray with clear lid"
-  ].includes(metalSelection) || /^Metal tiramisu clasp tin - [0-9]{2,3} x [0-9]{2,3} x [0-9]{2,3} mm - reference size$/.test(metalSelection);
-  const whatsappMessage = encodeURIComponent(eventBowl
+  ].includes(metalSelection) || [
+    "150 x 60 x 65", "145 x 110 x 55", "185 x 105 x 65", "120 x 120 x 95"
+  ].some(size => metalSelection === "Metal tiramisu clasp tin - " + size + " mm - reference size");
+  const contactSelection = metalEnquiry && document.getElementById("contact-inquiry-form");
+  const genericMessage = "Hi, I'm interested in your clear dessert packaging products. Please send me more information.";
+  const catalogueMessage = eventBowl
     ? "Hi, I'd like a quotation per " + metalSelection + ". Please confirm capacity, minimum quantity, carton packing and sample options."
     : foilEnquiry
-    ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Please quote per pan and lid set, starting at 2,500 sets, with carton details and sample options."
+    ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Please quote per pan and clear PET lid set, starting at 1 carton of 2,500 sets. Include packed dimensions, gross weight and sample options."
     : metalEnquiry
     ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Could you confirm the pack contents, minimum quantity and sample options?"
-    : "Hi, I'm interested in your clear dessert packaging products. Please send me more information."
-  );
+    : genericMessage;
+  const whatsappMessage = encodeURIComponent(contactSelection ? genericMessage : catalogueMessage);
   floatingWhatsApp.id = "global-whatsapp-float";
   floatingWhatsApp.className = "wa-floating global-wa-floating";
   floatingWhatsApp.href = "https://wa.me/8619032003411?text=" + whatsappMessage;
-  if (metalEnquiry) {
+  if (metalEnquiry && !contactSelection) {
     document.querySelectorAll('a[href^="https://wa.me/8619032003411"]').forEach(link => {
       if (new URL(link.href).pathname === "/8619032003411") link.href = floatingWhatsApp.href;
     });
@@ -357,7 +361,7 @@ document.addEventListener("DOMContentLoaded", function () {
     };
     prefillProduct();
     // Show guidance only for the selected catalogue item. Leave the buyer's message editable and untouched.
-    if (metalEnquiry && form.id === "contact-inquiry-form") {
+    if (form === contactSelection) {
       const field = form.elements.namedItem("product");
       const message = form.elements.namedItem("message");
       const tip = document.createElement("small");
@@ -365,21 +369,42 @@ document.addEventListener("DOMContentLoaded", function () {
       tip.textContent = eventBowl
         ? "Please include the number of bowls, event date and delivery postcode. List any cups or accessories separately."
         : foilEnquiry
-        ? (foilColor ? foilColor + " pan. " : "") + "Minimum 2,500 sets. Each set includes one 200 ml foil pan and one clear lid. Include your quantity and delivery postcode."
+        ? (foilColor ? foilColor + " pan. " : "") + "Minimum order of 1 carton (2,500 sets). Each set includes one 200 ml foil pan and one clear PET lid. Include your carton quantity and delivery postcode."
         : metalSelection === "Metal tiramisu gift tin with custom printed sleeve"
           ? "Include the tin size, quantity per design, sleeve or print preference, insert needs and delivery country."
           : metalSelection === "Rectangular aluminum foil tiramisu tray with clear lid"
             ? "Include the tray size, number of pan and lid sets and delivery country."
             : "Include your portion size, topping height, insert needs, set quantity and delivery country.";
       message.before(tip);
-      const refreshTip = () => {
+      // Store original destinations after the site's standard CC is applied.
+      // A change to the product restores the same links as an ordinary Contact visit.
+      const links = [];
+      for (const link of document.querySelectorAll('a[href^="mailto:"],a[href^="https://wa.me/8619032003411"]')) {
+        const target = new URL(link.href);
+        if (target.protocol === "mailto:" && target.pathname.toLowerCase() === PUBLIC_EMAIL) {
+          if (target.searchParams.has("subject") || target.searchParams.has("body")) continue;
+          target.searchParams.set("subject", "Quote request - " + metalSelection);
+          target.searchParams.set("body", catalogueMessage);
+          // Mail clients need percent-encoded spaces in subject and body.
+          target.search = target.searchParams.toString().replaceAll("+", "%20");
+        } else if (target.origin === "https://wa.me" && target.pathname === "/8619032003411") {
+          target.searchParams.set("text", catalogueMessage);
+        } else continue;
+        links.push({ link, original: link.href, selected: target.href });
+      }
+      const refreshContact = () => {
         tip.hidden = field.value.trim() !== metalSelection;
+        for (const { link, original, selected } of links) {
+          link.href = tip.hidden ? original : selected;
+        }
         if (tip.hidden) message.removeAttribute("aria-describedby");
         else message.setAttribute("aria-describedby", tip.id);
       };
-      field.addEventListener("input", refreshTip);
-      form.addEventListener("reset", () => queueMicrotask(refreshTip));
-      refreshTip();
+      field.addEventListener("input", refreshContact);
+      field.addEventListener("change", refreshContact);
+      form.addEventListener("reset", () => queueMicrotask(refreshContact));
+      window.addEventListener("pageshow", refreshContact);
+      refreshContact();
     }
     let formStarted = false;
     form.addEventListener("input", () => {

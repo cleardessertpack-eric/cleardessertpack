@@ -14,9 +14,17 @@ for (const file of ['products-data.js', 'product-renderer.js']) {
 let html = fs.readFileSync(path.join(root, 'products.html'), 'utf8');
 // The redesigned catalogue already contains its cards in the HTML source.
 if (html.includes('<main class="product-index">')) {
-  const cards = (html.match(/class="wholesale-product" id=/g) || []).length;
-  if (cards !== 24) throw new Error(`Expected 24 static product cards, found ${cards}`);
-  console.log('Preserved 24 static cards in the products collection.');
+  const expected = { ps: 16, pet: 3, glass: 5, tin: 4, foil: 1 };
+  const cards = [...html.matchAll(/<article class="wholesale-product" id="([^"]+)" data-material="([^"]+)"/g)];
+  for (const [key, count] of Object.entries(expected)) {
+    const found = cards.filter(([, , material]) => material === key).length;
+    if (found !== count) throw new Error(`Expected ${count} ${key} options, found ${found}`);
+  }
+  const total = Object.values(expected).reduce((sum, n) => sum + n, 0);
+  if (cards.length !== total || new Set(cards.map(([, id]) => id)).size !== total) {
+    throw new Error('Check product count and unique product IDs.');
+  }
+  console.log(`Preserved ${total} static cards in the products collection.`);
   process.exit(0);
 }
 for (const material of ['PS', 'PET']) {

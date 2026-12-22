@@ -9,7 +9,7 @@ const applyArticleEnquiryContext = () => {
       "Direct filling or inserted portion, tool width and withdrawal path",
       "Finished portion, board and decoration dimensions in mm",
       "Where the first mark appears and the sample model tested",
-      "Quantity in complete plastic sets per model (one body and one matching lid per set)",
+      "Sets per model and, for foil pans, where the topping first touches the lid",
       "Destination country and postcode"
     ]
   },
@@ -20,7 +20,7 @@ const applyArticleEnquiryContext = () => {
       "Target net dessert weight (g) and recipe version",
       "Direct fill or slice on a board",
       "Finished dimensions including board and highest topping",
-      "Candidate box and matching lid version, if known",
+      "Candidate container, matching lid and measured gap above the topping",
       "Sets needed per model (one box and one matching lid per set)",
       "Delivery country, postcode and required date"
     ]
@@ -66,7 +66,7 @@ const applyArticleEnquiryContext = () => {
     "fields": [
       "Trade customer types and portion formats",
       "Candidate models and matching lids",
-      "Weekly sets and opening cartons per model",
+      "Weekly sets and opening cartons per model, including any N214(166) pan and PET lid sets",
       "Resale unit and sample requirements",
       "Packed dimensions, gross weight and mix options to confirm",
       "Delivery country, postcode and required date"
@@ -125,8 +125,8 @@ const applyArticleEnquiryContext = () => {
       "Dessert dimensions and filled pack mass",
       "Carrier opening and clear base dimensions, supports or dividers",
       "Bag or tote, drop sequence and first issue observed, if any",
-      "Complete plastic sets per model (one box and one matching lid per set)",
-      "For a foil pan or tin, closed size including rim or clasps and any insert movement",
+      "Complete sets per model or N214(166) cartons (2,500 pan and PET lid sets each)",
+      "For foil pans or tins, size including rim or clasps and change in the insert and board gaps",
       "Delivery country, postcode and required sample date"
     ]
   },
@@ -135,8 +135,8 @@ const applyArticleEnquiryContext = () => {
     "application": "How to Compare Tiramisu Container Costs per Complete Set",
     "fields": [
       "Model and matching lid",
-      "Plastic sets needed per model (one box and one matching lid per set)",
-      "Foil pans or tins, matching lids and required insert counts, if applicable",
+      "Plastic sets per model or N214(166) cartons (2,500 pan and PET lid sets each)",
+      "Metal pack components and quantities per case for separately quoted trays and lids",
       "Oval glass dishes in pieces, if needed",
       "Delivery country and postcode",
       "Packing and delivery charges to include",
@@ -162,7 +162,7 @@ const applyArticleEnquiryContext = () => {
         "Dessert dimensions including board, peak height and net weight",
         "Storage, stacking and delivery conditions",
         "Sample sets needed per model (one box and one matching lid per set)",
-      "Foil rim or clasp, lid and insert revisions and smallest measured gap, if applicable",
+      "For metal packs, lid type, closure, insert revision and smallest measured gap",
         "Open fit or document questions and sample ID, if any",
         "Delivery country, postcode and required date"
       ]
