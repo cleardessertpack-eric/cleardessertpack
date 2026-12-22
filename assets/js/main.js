@@ -70,7 +70,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Carry only recognised metal catalogue selections to WhatsApp, never arbitrary query text.
   const quoteParams = new URLSearchParams(window.location.search);
-  const metalSelection = document.querySelector("main.metal-range") ? "Metal tiramisu boxes" :
+  const detailQuote = document.querySelector("main.metal-detail a[data-metal-quote]");
+  const metalSelection = detailQuote ? new URL(detailQuote.href).searchParams.get("product") :
+    document.querySelector("main.metal-range") ? "Metal tiramisu boxes" :
     document.getElementById("contact-inquiry-form") && !quoteParams.has("sku") && !quoteParams.has("guide")
       ? quoteParams.get("product") : "";
   const metalEnquiry = [

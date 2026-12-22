@@ -20,14 +20,6 @@
 .metal-range .wholesale-product-spec { font-size:16px; line-height:1.55 }
 .metal-range .wholesale-product-actions { padding-top:20px }
 .metal-range .wholesale-product-actions .btn { padding-inline:20px }
-.metal-range .size-band { background:var(--paper); padding-block:var(--space) }
-.metal-range .size-layout,.metal-range .answers { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.32fr); align-items:center; gap:6% }
-.metal-range .size-layout img { width:100%; height:auto; border-radius:12px }
-.metal-range .size-row { border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:14px; padding:14px 0; font-size:15px; font-weight:600; color:var(--clay) }
-.metal-range .sizes { margin:22px 0 16px; border-top:1px solid var(--line) }
-.metal-range .size-row b { color:var(--ink); font-size:17px; font-variant-numeric:tabular-nums }
-.metal-range .size-row:hover span { text-decoration:underline; text-underline-offset:4px }
-.metal-range .size-note { font-size:14px }
 .metal-range .answers { padding-block:var(--space); align-items:start }
 .metal-range .answers h3 { font-size:19px; margin:0 0 8px }
 .metal-range .answers p+p { margin-top:14px }
@@ -37,19 +29,38 @@
   .metal-range .wholesale-intro .collection-intro-grid { gap:24px; grid-template-columns:1.06fr 1fr }
   .metal-range .collection-lead-image img { aspect-ratio:1 }
   .metal-range .hero-actions { gap:16px }
-  .metal-range .size-layout,.metal-range .answers { grid-template-columns:2fr 3fr; gap:30px }
+  .metal-range .answers { grid-template-columns:2fr 3fr; gap:30px }
 }
 @media(max-width:760px){
-  .metal-range .wholesale-intro .collection-intro-grid,.metal-range .formats .wholesale-grid,.metal-range .size-layout,.metal-range .answers { grid-template-columns:1fr }
+  .metal-range .wholesale-intro .collection-intro-grid,.metal-range .formats .wholesale-grid,.metal-range .answers { grid-template-columns:1fr }
   .metal-range .intro-text h1 { max-width:none }
   .metal-range .collection-lead-image { grid-column:1; margin:0 }
   .metal-range .collection-lead-image img { aspect-ratio:1.43 }
   .metal-range .formats .wholesale-grid { gap:36px }
-  .metal-range .wholesale-product-image,.metal-range .size-layout img { max-width:430px; margin-inline:auto; width:100% }
+  .metal-range .wholesale-product-image { max-width:430px; margin-inline:auto; width:100% }
   .metal-range .wholesale-product-actions .btn { min-height:46px }
-  .metal-range .size-layout>div { grid-row:1 }
-  .metal-range .size-row b { font-size:15px }
-  .metal-range .size-row { gap:6px; flex-wrap:wrap; font-size:14px }
   .metal-range .answers h2 { max-width:none; margin-bottom:0 }
   .metal-range .answers { gap:20px }
+}
+.metal-range .tin-catalogue { padding-block:var(--space) }
+.metal-range .tin-catalogue h2 { margin-bottom:10px }
+.metal-range .tin-catalogue>p { max-width:84ch; margin:0 0 26px }
+.metal-range .tin-catalogue .wholesale-product-image { border:1px solid var(--line); background:white }
+.metal-range .tin-catalogue .wholesale-product-image:hover { border-color:var(--clay) }
+.metal-range .tin-catalogue h3 a:hover { color:var(--clay) }
+.metal-range .tin-catalogue .wholesale-product-spec { font-size:15px }
+.metal-range .tin-catalogue .btn { padding-inline:14px }
+.metal-range .formats { border-top:1px solid var(--line) }
+.metal-range .answers { border-top:1px solid var(--line) }
+@media(min-width:981px) and (max-width:1100px){
+  .metal-range .tin-catalogue .wholesale-product-actions { gap:8px }
+  .metal-range .tin-catalogue .btn { padding-inline:10px }
+}
+@media(max-width:590px){
+  .metal-range .tin-catalogue .wholesale-grid { gap:28px 14px }
+  .metal-range .tin-catalogue h3 { font-size:clamp(14px,3.95vw,18px) }
+  .metal-range .tin-catalogue .wholesale-product-details { padding:13px 0 0 }
+  .metal-range .tin-catalogue .wholesale-product-spec { font-size:14px; line-height:1.45 }
+  .metal-range .tin-catalogue .wholesale-product-actions { padding-top:14px; display:grid; text-align:center; gap:0 }
+  .metal-range .tin-catalogue .details-link { padding-block:10px }
 }
