@@ -126,6 +126,7 @@ const applyArticleEnquiryContext = () => {
       "Carrier opening and clear base dimensions, supports or dividers",
       "Bag or tote, drop sequence and first issue observed, if any",
       "Complete plastic sets per model (one box and one matching lid per set)",
+      "For a foil pan or tin, closed size including rim or clasps and any insert movement",
       "Delivery country, postcode and required sample date"
     ]
   },
@@ -135,6 +136,7 @@ const applyArticleEnquiryContext = () => {
     "fields": [
       "Model and matching lid",
       "Plastic sets needed per model (one box and one matching lid per set)",
+      "Foil pans or tins, matching lids and required insert counts, if applicable",
       "Oval glass dishes in pieces, if needed",
       "Delivery country and postcode",
       "Packing and delivery charges to include",
@@ -160,6 +162,7 @@ const applyArticleEnquiryContext = () => {
         "Dessert dimensions including board, peak height and net weight",
         "Storage, stacking and delivery conditions",
         "Sample sets needed per model (one box and one matching lid per set)",
+      "Foil rim or clasp, lid and insert revisions and smallest measured gap, if applicable",
         "Open fit or document questions and sample ID, if any",
         "Delivery country, postcode and required date"
       ]

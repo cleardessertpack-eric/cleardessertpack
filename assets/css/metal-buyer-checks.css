@@ -1,0 +1,32 @@
+/* Local layout for the set checker and sample notes. Typography follows the guide. */
+.cdp-article .guide-body :is(#metal-set-calculator,#metal-sample-check,#metal-delivery-check) { scroll-margin-top:110px }
+.cdp-article .guide-body .metal-count-example { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.4fr); gap:24px; align-items:center; margin:16px 0 20px }
+.cdp-article .guide-body .metal-count-example .article-figure { margin:0 }
+.cdp-article .guide-body .metal-count-example img { aspect-ratio:1; border-radius:12px; object-fit:contain }
+.cdp-article .guide-body .metal-count-example p:last-child { margin-bottom:0 }
+#metal-set-tool .metal-examples { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 18px }
+#metal-set-tool .metal-examples button { background:white; cursor:pointer; font:600 14px/1.3 var(--sans); color:var(--clay); border:1px solid var(--line); border-radius:7px; padding:10px 15px; min-height:44px }
+#metal-set-tool .metal-examples button:hover { border-color:var(--clay) }
+#metal-set-tool .cdp-field { min-width:0 }
+#metal-set-tool .cdp-field label { font-family:var(--sans); font-size:14px; color:var(--ink) }
+#metal-set-tool .cdp-field input { width:100%; min-width:0; font:500 16px/1.35 var(--sans); background:white }
+#metal-set-tool output { display:grid; margin:18px 0 0; padding-top:16px; border-top:1px solid var(--line); font:400 16px/1.5 var(--sans) }
+#metal-set-tool output strong { font-size:19px; color:var(--clay) }
+#metal-set-tool [data-metal-price]:not(:empty) { margin-top:6px; font-weight:600 }
+@media(max-width:660px){
+  .cdp-article .guide-body .metal-count-example { grid-template-columns:minmax(0,1fr); gap:14px }
+  .cdp-article .guide-body .metal-count-example .article-figure { width:100%; max-width:360px; justify-self:center }
+  #metal-set-tool .metal-examples button { flex:1 1 auto }
+  #metal-set-tool .cdp-form-grid { grid-template-columns:minmax(0,1fr) }
+}
+.cdp-article .guide-body .metal-record td > span { display:none }
+.cdp-article .guide-body .metal-record { container-type:inline-size }
+.cdp-article .guide-body .metal-record table { min-width:0; width:100% }
+@container (max-width:660px){
+  .cdp-article .guide-body .metal-record table { display:block; min-width:0; width:100%; margin:0 }
+  .cdp-article .guide-body .metal-record thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+  .cdp-article .guide-body .metal-record :is(tbody,tr,th[scope="row"],td) { display:block; width:auto; min-width:0; white-space:normal; box-sizing:border-box }
+  .cdp-article .guide-body .metal-record th[scope="row"] { padding:13px 16px; background:var(--cream,#faf6f0); font-size:16px }
+  .cdp-article .guide-body .metal-record td { padding:12px 16px; font-size:15px; line-height:1.55 }
+  .cdp-article .guide-body .metal-record td > span { display:block; font-size:14px; color:var(--ink); font-weight:700; margin-bottom:4px }
+}

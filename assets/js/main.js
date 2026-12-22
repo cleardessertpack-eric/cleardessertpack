@@ -78,13 +78,16 @@ document.addEventListener("DOMContentLoaded", function () {
   const foilName = "N214(166) - 200 ml mini aluminum loaf pan with clear lid";
   const foilColor = ["Gold", "White", "Blue", "Red", "Pink"].find(color => metalSelection === foilName + " - " + color);
   const foilEnquiry = metalSelection === foilName || !!foilColor;
-  const metalEnquiry = foilEnquiry || [
+  const eventBowl = metalSelection === "NX-309 stainless steel pedestal bowl for event service";
+  const metalEnquiry = eventBowl || foilEnquiry || [
     "Metal tiramisu boxes",
     "Metal tiramisu tin with clasp lid and fitted insert",
     "Metal tiramisu gift tin with custom printed sleeve",
     "Rectangular aluminum foil tiramisu tray with clear lid"
   ].includes(metalSelection) || /^Metal tiramisu clasp tin - [0-9]{2,3} x [0-9]{2,3} x [0-9]{2,3} mm - reference size$/.test(metalSelection);
-  const whatsappMessage = encodeURIComponent(foilEnquiry
+  const whatsappMessage = encodeURIComponent(eventBowl
+    ? "Hi, I'd like a quotation per " + metalSelection + ". Please confirm capacity, minimum quantity, carton packing and sample options."
+    : foilEnquiry
     ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Please quote per pan and lid set, starting at 2,500 sets, with carton details and sample options."
     : metalEnquiry
     ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Could you confirm the pack contents, minimum quantity and sample options?"
@@ -357,7 +360,9 @@ document.addEventListener("DOMContentLoaded", function () {
       const message = form.elements.namedItem("message");
       const tip = document.createElement("small");
       tip.id = "metal-quote-tip";
-      tip.textContent = foilEnquiry
+      tip.textContent = eventBowl
+        ? "Please include the number of bowls, event date and delivery postcode. List any cups or accessories separately."
+        : foilEnquiry
         ? (foilColor ? foilColor + " pan. " : "") + "Minimum 2,500 sets. Each set includes one 200 ml foil pan and one clear lid. Include your quantity and delivery postcode."
         : metalSelection === "Metal tiramisu gift tin with custom printed sleeve"
           ? "Include the tin size, quantity per design, sleeve or print preference, insert needs and delivery country."

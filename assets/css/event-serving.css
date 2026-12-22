@@ -1,0 +1,25 @@
+.applications-page .event-link { display:inline-block; font:600 15px/1.5 var(--sans); color:var(--clay); text-decoration:underline; text-underline-offset:4px }
+.applications-page .event-link:hover { color:var(--coffee) }
+.applications-page .card .event-link { padding:10px 0 }
+#pedestal-bowls { scroll-margin-top:98px; border-top:1px solid var(--line) }
+#pedestal-bowls .split { grid-template-columns:minmax(0,1fr) minmax(0,1.08fr); gap:6% }
+#pedestal-bowls figure { margin:0 }
+#pedestal-bowls figure img { width:100%; height:auto; border-radius:12px }
+#pedestal-bowls figcaption { font-size:14px; margin:10px 0 0; color:var(--muted) }
+#pedestal-bowls h2 { margin:10px 0 16px; max-width:22ch; text-wrap:pretty }
+#pedestal-bowls p { color:var(--muted); margin:0 }
+#pedestal-bowls .event-model { color:var(--clay); font-weight:700; font-size:15px }
+#pedestal-bowls dl { margin:20px 0; font-size:15px; border-top:1px solid var(--line) }
+#pedestal-bowls dl div { display:grid; grid-template-columns:8.5em minmax(0,1fr); padding:10px 0; border-bottom:1px solid var(--line) }
+#pedestal-bowls dt { font-weight:700 }
+#pedestal-bowls dd { margin:0; color:var(--muted) }
+#pedestal-bowls .event-links { display:flex; align-items:center; flex-wrap:wrap; gap:14px 20px; margin-top:22px }
+@media(max-width:960px) {
+  #pedestal-bowls .split { grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr); gap:4% }
+}
+@media(max-width:760px) {
+  #pedestal-bowls .split { grid-template-columns:minmax(0,1fr); gap:24px }
+  #pedestal-bowls figure { max-width:440px; justify-self:center }
+  #pedestal-bowls dl div { grid-template-columns:8em minmax(0,1fr); font-size:14px }
+  #pedestal-bowls .event-links { justify-content:flex-start }
+}
