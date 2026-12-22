@@ -1,0 +1,18 @@
+#metal-fit { scroll-margin-top:110px }
+#fit-tool { margin:16px 0 20px }
+#fit-tool .fit-actions { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px }
+#fit-tool button { cursor:pointer; font:600 14px/1.3 var(--sans); color:var(--clay); background:#fff; border:1px solid var(--line); border-radius:7px; min-height:44px; padding:10px 15px }
+#fit-tool button:hover { border-color:var(--clay) }
+#fit-tool .cdp-field { display:flex; flex-direction:column; justify-content:flex-end }
+#fit-tool label { font:600 14px/1.45 var(--sans); color:var(--ink) }
+#fit-tool input { min-width:0; width:100%; font:500 16px/1.35 var(--sans); background:white }
+#fit-tool input[aria-invalid="true"] { border-color:var(--clay) }
+#fit-tool .fit-height { margin:18px 0 12px; font:400 15px/1.6 var(--sans) }
+#fit-result { display:grid; gap:5px; margin-top:18px; padding-top:16px; border-top:1px solid var(--line); font:400 16px/1.5 var(--sans) }
+#fit-result :empty { display:none }
+#fit-summary { font-size:18px; color:var(--clay) }
+#fit-margins { font-weight:600 }
+@media(min-width:360px) and (max-width:760px){
+  #fit-tool .cdp-form-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+  #fit-tool input { padding-inline:10px }
+}

@@ -1,0 +1,11 @@
+#pan-receipt,#reorder-calculator,#foil-reorder,.foil-pans #order-title {scroll-margin-top:110px}
+.set-inputs .receipt-link {grid-column:1/-1;justify-self:start;line-height:1.5;font-size:15px}
+#stock-tool .stock-choice {display:grid;gap:7px;min-width:0;margin:0 0 18px}
+#stock-tool .stock-choice select {width:100%;max-width:100%;min-width:0;background-color:#fff;font-size:16px}
+#stock-context {font:400 14px/1.5 var(--sans);color:var(--ink-soft)}
+#stock-tool input[readonly] {background-color:var(--cream);color:var(--ink);font-weight:700}
+#stock-tool input {font-size:16px}
+#stock-tool .cdp-field {min-width:0}
+#stock-tool .cdp-form-grid .cdp-field {display:flex;flex-direction:column;justify-content:flex-end}
+#stock-tool input[aria-invalid="true"] {border-color:var(--clay)}
+#stock-tool .cdp-form-foot button {min-height:44px}

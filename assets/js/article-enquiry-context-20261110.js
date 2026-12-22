@@ -41,7 +41,7 @@ const applyArticleEnquiryContext = () => {
     "application": "How to Store Empty Tiramisu Containers Before Filling",
     "fields": [
       "Box model and matching lid reference",
-      "Complete plastic sets per model (one box and one matching lid per set)",
+      "Usable sets per model, spare parts and intact cartons if required",
       "Carton dimensions, sets per carton or inner packing details needed",
       "Shelf opening or handling constraints, if relevant",
       "Affected quantity, component lot and storage issue, if applicable",
@@ -53,9 +53,9 @@ const applyArticleEnquiryContext = () => {
     "application": "Tiramisu Container Inventory: When to Reorder Bodies and Lids",
     "fields": [
       "Box model and approved matching lid reference",
-      "Free bodies and matching lids after holds and reservations, if relevant",
+      "Free boxes or pans and matching lids after holds and reservations",
       "Replenishment quantity in complete sets or full cartons per model",
-      "Sets per carton to confirm (one box and one matching lid per set)",
+      "Confirmed pack size or model to check (N214(166) has 2,500 sets per carton)",
       "Delivery country, postcode and required usable date",
       "Earliest quantity needed and any split delivery dates"
     ]
@@ -67,7 +67,7 @@ const applyArticleEnquiryContext = () => {
       "Trade customer types and portion formats",
       "Candidate models and matching lids",
       "Weekly sets and opening cartons per model, including any N214(166) pan and PET lid sets",
-      "Resale unit and sample requirements",
+      "Resale unit, sample requirements and any sealed-carton orders",
       "Packed dimensions, gross weight and mix options to confirm",
       "Delivery country, postcode and required date"
     ]
@@ -91,7 +91,7 @@ const applyArticleEnquiryContext = () => {
       "Body and matching lid reference, topping height",
       "Stage and surface where moisture first appeared",
       "Display conditions, label or sleeve and handling route",
-      "Quantity in complete plastic sets (one body and one matching lid per set)",
+      "Complete sets per model and viewing angle through the lid",
       "Destination country, postcode and sample deadline"
     ]
   },
@@ -100,7 +100,7 @@ const applyArticleEnquiryContext = () => {
     "application": "Why Won’t Your Tiramisu Container Lid Close? A Troubleshooting Guide",
     "fields": [
       "Body and lid reference and order batch",
-      "Empty versus filled closure result",
+      "First change in fit with the empty container, insert, board or dessert",
       "Affected quantity and photos",
       "Dessert height and storage conditions"
     ]
@@ -113,7 +113,7 @@ const applyArticleEnquiryContext = () => {
       "Gross mass per filled pack (g) and tallest topping height (mm)",
       "Layers including bottom, support points and any divider or tray",
       "Hold duration, storage conditions and first change observed",
-      "Complete plastic sets per model (one box and one matching lid per set)",
+      "Complete sets per model and points of contact on the lower lid",
       "Destination country, postcode and required sample date"
     ]
   },
@@ -147,7 +147,7 @@ const applyArticleEnquiryContext = () => {
     'tiramisu-container-size-guide': {
       product: 'Tiramisu containers — size selection',
       application: 'Tiramisu container size selection',
-      fields: ['Selected model or models (if known)', 'Finished dessert length × width × height including board and topping', 'Target portion weight if filling directly', 'Space needed beneath the closed lid', 'Sets per model (one box and one matching lid per set)', 'Destination country and postcode']
+      fields: ['Selected model or models (if known)', 'Finished dessert length × width × height including board and topping', 'Target portion weight if filling directly', 'Flat base, clear opening and space beneath the closed lid, if measured', 'Sets per model and any insert required for a clasp tin', 'Destination country and postcode']
     },
     'tiramisu-container-wholesale-buying-guide': {
       product: 'Wholesale tiramisu container order',
