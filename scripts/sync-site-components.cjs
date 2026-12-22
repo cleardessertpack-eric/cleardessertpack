@@ -8,7 +8,7 @@ const pages = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(([, ur
 // These articles use one compact quotation action, with context passed to Contact.
 const compactArticleRoutes = new Set(["/tiramisu-container-size-guide", "/tiramisu-container-wholesale-buying-guide", "/glass-vs-plastic-tiramisu-containers", "/tiramisu-containers-refrigerated-display", "/tiramisu-container-lid-not-closing", "/stacking-filled-tiramisu-containers", "/tiramisu-containers-for-delivery", "/tiramisu-container-cost-per-set", "/filling-tiramisu-containers-clean-layers", "/tiramisu-containers-250g-500g", "/single-serve-vs-family-tiramisu-containers", "/storing-empty-tiramisu-containers", "/tiramisu-container-inventory-reorder", "/tiramisu-packaging-distributor-starter-range"]);
 const activeSection = route => {
-  if (['/clear-dessert-box-sizes', '/packaging-kits', '/wholesale-tiramisu-boxes', '/transparent-plastic-dessert-boxes', '/glass-baking-dishes'].includes(route)) return '/products';
+  if (['/clear-dessert-box-sizes', '/packaging-kits', '/wholesale-tiramisu-boxes', '/transparent-plastic-dessert-boxes', '/glass-baking-dishes', '/metal-tiramisu-boxes'].includes(route)) return '/products';
   if (route === '/applications') return '/factory';
   if (compactArticleRoutes.has(route) || route.startsWith('/how-to-') || ['/tiramisu-container-size-guide', '/tiramisu-container-wholesale-buying-guide'].includes(route) || route === '/custom-dessert-packaging-guide' || route === '/eco-friendly-dessert-containers-bulk') return '/resources';
   return route;
@@ -38,7 +38,10 @@ for (const route of pages) {
     forms++;
   }
   const quoteHref = html.includes('<main class="cdp-article"') || compactArticleRoutes.has(route) ? '#quoteForm' : formId ? `#${formId}` : '/contact#contact-inquiry-form';
-  let header = templates['site-header'].replaceAll('{{QUOTE_HREF}}', quoteHref);
+  const headerQuote = route === '/metal-tiramisu-boxes'
+    ? '/contact?product=Metal%20tiramisu%20boxes#contact-inquiry-form'
+    : quoteHref;
+  let header = templates['site-header'].replaceAll('{{QUOTE_HREF}}', headerQuote);
   // The homepage has its own payment terms. Keep all navigation shared.
   if (route === '/') {
     const notice = /<div class="cdp-topbar cdp-payment-notice">[\s\S]*?<\/div>/;

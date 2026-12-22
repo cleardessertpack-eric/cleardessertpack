@@ -32,3 +32,14 @@
 .product-index-footer a{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.product-index-toolbar{min-height:58px}.product-index-group{margin-bottom:36px}}
 @media(max-width:520px){.product-index-materials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.product-index-materials button{justify-content:space-between;padding:10px}.product-index-toolbar{align-items:flex-start;padding:12px 0}.product-index-toolbar-start{gap:9px}.product-index-toolbar select{width:158px}.product-index-toolbar .wholesale-view-toggle{margin-top:1px}.product-index .wholesale-product h3{font-size:.86rem}.product-card-details{font-size:.75rem}.product-card-details summary{padding:10px 0}}
+
+/* Opens the made-to-order enquiry collection without changing the model filters. */
+.product-index-materials .metal-collection-link {
+  display:inline-flex; align-items:center; gap:8px; padding:12px 0;
+  color:var(--clay); font:600 16px/1.35 var(--sans);
+}
+.product-index-materials .metal-collection-link span { font-size:1.15em; line-height:1 }
+.product-index-materials .metal-collection-link:hover { text-decoration:underline; text-underline-offset:4px }
+@media (max-width:760px) {
+  .product-index-materials .metal-collection-link { grid-column:1/-1; font-size:14px; padding:10px 0 }
+}

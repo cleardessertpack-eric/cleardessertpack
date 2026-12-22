@@ -68,12 +68,29 @@ document.addEventListener("DOMContentLoaded", function () {
   const floatingWhatsApp = floatingLinks.shift() || document.createElement("a");
   floatingLinks.forEach((link) => link.remove());
 
-  const whatsappMessage = encodeURIComponent(
-    "Hi, I'm interested in your clear dessert packaging products. Please send me more information."
+  // Carry only recognised metal catalogue selections to WhatsApp, never arbitrary query text.
+  const quoteParams = new URLSearchParams(window.location.search);
+  const metalSelection = document.querySelector("main.metal-range") ? "Metal tiramisu boxes" :
+    document.getElementById("contact-inquiry-form") && !quoteParams.has("sku") && !quoteParams.has("guide")
+      ? quoteParams.get("product") : "";
+  const metalEnquiry = [
+    "Metal tiramisu boxes",
+    "Metal tiramisu tin with clasp lid and fitted insert",
+    "Metal tiramisu gift tin with custom printed sleeve",
+    "Rectangular aluminum foil tiramisu tray with clear lid"
+  ].includes(metalSelection) || /^Metal tiramisu clasp tin - [0-9]{2,3} x [0-9]{2,3} x [0-9]{2,3} mm - reference size$/.test(metalSelection);
+  const whatsappMessage = encodeURIComponent(metalEnquiry
+    ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Could you confirm the pack contents, minimum quantity and sample options?"
+    : "Hi, I'm interested in your clear dessert packaging products. Please send me more information."
   );
   floatingWhatsApp.id = "global-whatsapp-float";
   floatingWhatsApp.className = "wa-floating global-wa-floating";
   floatingWhatsApp.href = "https://wa.me/8619032003411?text=" + whatsappMessage;
+  if (metalEnquiry) {
+    document.querySelectorAll('a[href^="https://wa.me/8619032003411"]').forEach(link => {
+      if (new URL(link.href).pathname === "/8619032003411") link.href = floatingWhatsApp.href;
+    });
+  }
   floatingWhatsApp.target = "_blank";
   floatingWhatsApp.rel = "noopener noreferrer";
   floatingWhatsApp.title = "WhatsApp Us";
