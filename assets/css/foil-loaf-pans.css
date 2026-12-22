@@ -1,0 +1,29 @@
+.foil-pans .model-number { color:var(--clay); font-size:15px; font-weight:700; margin:0 0 12px }
+.foil-pans .tin-summary h1 { max-width:19ch; text-wrap:pretty }
+.foil-pans .tin-specs { margin-block:20px }
+.foil-pans .tin-specs strong { color:var(--ink) }
+.foil-pans .tin-summary h2 { margin:0 0 10px }
+.foil-pans .pan-colors { display:flex; flex-wrap:wrap; gap:7px }
+.pan-colors button { display:inline-flex; gap:7px; justify-content:center; align-items:center; font:600 14px/1.25 var(--sans); background:white; padding:8px 12px; min-height:43px; border:1px solid #cfbeb3; border-radius:7px; color:var(--ink); cursor:pointer }
+.pan-colors button::before { content:""; width:13px; height:13px; border-radius:50%; border:1px solid #321f1933; background:var(--chip) }
+.pan-colors [data-pan-color="Gold"] { --chip:#e3b24e }
+.pan-colors [data-pan-color="White"] { --chip:#fff }
+.pan-colors [data-pan-color="Blue"] { --chip:#89d8dd }
+.pan-colors [data-pan-color="Red"] { --chip:#d23535 }
+.pan-colors [data-pan-color="Pink"] { --chip:#f0b4c0 }
+.pan-colors button:hover,.pan-colors button[aria-pressed="true"] { border-color:var(--clay); color:var(--clay) }
+.pan-colors button[aria-pressed="true"] { box-shadow:inset 0 0 0 1px var(--clay); background:#fbeae4 }
+.foil-pans .color-note { font-size:14px; line-height:1.5; margin:10px 0 21px }
+.foil-pans #sample-fit { scroll-margin-top:95px }
+.foil-pans :is(.tin-trial,.tin-buying,.set-check) a { color:var(--clay); font-weight:600; text-decoration:underline; text-underline-offset:4px }
+.set-check { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:6%; align-items:center }
+.set-check p { margin:12px 0 15px }
+.set-inputs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; background:var(--cream); border-radius:12px; padding:clamp(18px,2.6vw,32px) }
+.set-inputs label { font-size:15px; font-weight:700 }
+.set-inputs input { display:block; background:#fff; color:var(--ink); padding:10px; border:1px solid #cfbeb3; border-radius:6px; font:500 16px/1.4 var(--sans); width:100%; margin-top:6px }
+.set-inputs output { grid-column:1/-1; color:var(--clay); font-weight:700; border-top:1px solid var(--line); padding-top:12px }
+@media(max-width:760px){
+  .foil-pans .tin-summary h1 { max-width:23ch; text-wrap:balance }
+  .pan-colors button { padding:9px 11px }
+  .set-check { grid-template-columns:minmax(0,1fr); gap:20px }
+}

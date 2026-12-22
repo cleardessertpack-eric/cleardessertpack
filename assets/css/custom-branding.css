@@ -61,3 +61,14 @@
 @media(max-width:760px){.branding-page .branding-hero{padding:30px 0}.branding-hero-grid{grid-template-columns:1fr;gap:24px}.branding-page .branding-hero h1{font-size:2.55rem}.branding-hero-visual{max-width:none;width:100%;justify-self:stretch}.branding-hero-visual img{aspect-ratio:4/3;object-position:center}.branding-hero-actions .btn{flex:1 1 150px}.branding-hero-note{line-height:1.7}.branding-gallery-meta{flex-direction:column;gap:3px}.branding-filters{justify-content:flex-start;gap:7px}.branding-filters button{font-size:.74rem;padding:8px 12px}.branding-page .branding-quote{padding:28px 18px}.branding-quote-list{grid-template-columns:1fr;gap:8px;margin-top:20px}.branding-page .branding-quote h2{font-size:2rem}.branding-page .branding-quote .form{padding:18px}.branding-lightbox-footer h2{font-size:.9rem}}
 @media(max-width:440px){.branding-form-row{grid-template-columns:1fr}.branding-page .branding-hero h1{font-size:2.3rem}.branding-hero-note{font-size:.7rem}}
 @media(prefers-reduced-motion:reduce){.branding-gallery-open img{transition:none}.branding-gallery-open:hover img{transform:none}}
+
+.branding-page .gift-options { margin-top:26px; padding:clamp(20px,3vw,40px); background:var(--cream); border-radius:12px; scroll-margin-top:104px }
+.branding-page .gift-options h2 { margin:0 0 12px; font-size:clamp(27px,2.6vw,39px); text-wrap:pretty }
+.branding-page .gift-options p { margin:0; color:var(--muted); max-width:91ch }
+.branding-page .gift-options p a { color:var(--clay); text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.branding-page .gift-methods { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5%; margin:24px 0 }
+.branding-page .gift-methods h3 { font-size:19px; margin:0 0 9px }
+@media(max-width:760px){
+  .branding-page .gift-methods { grid-template-columns:1fr; gap:20px }
+  .branding-page .gift-options a.btn { max-width:100%; text-align:center; padding:10px 14px }
+}

@@ -9,7 +9,7 @@ const pages = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(([, ur
 const compactArticleRoutes = new Set(["/tiramisu-container-size-guide", "/tiramisu-container-wholesale-buying-guide", "/glass-vs-plastic-tiramisu-containers", "/tiramisu-containers-refrigerated-display", "/tiramisu-container-lid-not-closing", "/stacking-filled-tiramisu-containers", "/tiramisu-containers-for-delivery", "/tiramisu-container-cost-per-set", "/filling-tiramisu-containers-clean-layers", "/tiramisu-containers-250g-500g", "/single-serve-vs-family-tiramisu-containers", "/storing-empty-tiramisu-containers", "/tiramisu-container-inventory-reorder", "/tiramisu-packaging-distributor-starter-range"]);
 const activeSection = route => {
   if (/^\/metal-tiramisu-box-\d+x\d+x\d+mm$/.test(route)) return '/products';
-  if (['/clear-dessert-box-sizes', '/packaging-kits', '/wholesale-tiramisu-boxes', '/transparent-plastic-dessert-boxes', '/glass-baking-dishes', '/metal-tiramisu-boxes'].includes(route)) return '/products';
+  if (['/clear-dessert-box-sizes', '/packaging-kits', '/wholesale-tiramisu-boxes', '/transparent-plastic-dessert-boxes', '/glass-baking-dishes', '/metal-tiramisu-boxes', '/mini-aluminum-loaf-pans-with-lids'].includes(route)) return '/products';
   if (route === '/applications') return '/factory';
   if (compactArticleRoutes.has(route) || route.startsWith('/how-to-') || ['/tiramisu-container-size-guide', '/tiramisu-container-wholesale-buying-guide'].includes(route) || route === '/custom-dessert-packaging-guide' || route === '/eco-friendly-dessert-containers-bulk') return '/resources';
   return route;

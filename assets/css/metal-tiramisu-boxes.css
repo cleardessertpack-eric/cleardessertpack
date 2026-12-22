@@ -64,3 +64,10 @@
   .metal-range .tin-catalogue .wholesale-product-actions { padding-top:14px; display:grid; text-align:center; gap:0 }
   .metal-range .tin-catalogue .details-link { padding-block:10px }
 }
+
+.metal-range .formats .wholesale-product-image:hover img { transform:scale(1.025) }
+.metal-range .formats h3 a:hover { color:var(--clay) }
+@media(max-width:760px){
+  .metal-range .formats .wholesale-product-actions .btn { width:auto; padding-inline:14px }
+  .metal-range .formats .details-link { display:inline-flex; align-items:center; min-height:44px }
+}

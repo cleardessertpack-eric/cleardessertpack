@@ -75,13 +75,18 @@ document.addEventListener("DOMContentLoaded", function () {
     document.querySelector("main.metal-range") ? "Metal tiramisu boxes" :
     document.getElementById("contact-inquiry-form") && !quoteParams.has("sku") && !quoteParams.has("guide")
       ? quoteParams.get("product") : "";
-  const metalEnquiry = [
+  const foilName = "N214(166) - 200 ml mini aluminum loaf pan with clear lid";
+  const foilColor = ["Gold", "White", "Blue", "Red", "Pink"].find(color => metalSelection === foilName + " - " + color);
+  const foilEnquiry = metalSelection === foilName || !!foilColor;
+  const metalEnquiry = foilEnquiry || [
     "Metal tiramisu boxes",
     "Metal tiramisu tin with clasp lid and fitted insert",
     "Metal tiramisu gift tin with custom printed sleeve",
     "Rectangular aluminum foil tiramisu tray with clear lid"
   ].includes(metalSelection) || /^Metal tiramisu clasp tin - [0-9]{2,3} x [0-9]{2,3} x [0-9]{2,3} mm - reference size$/.test(metalSelection);
-  const whatsappMessage = encodeURIComponent(metalEnquiry
+  const whatsappMessage = encodeURIComponent(foilEnquiry
+    ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Please quote per pan and lid set, starting at 2,500 sets, with carton details and sample options."
+    : metalEnquiry
     ? "Hi, I'd like a wholesale quote for " + metalSelection + ". Could you confirm the pack contents, minimum quantity and sample options?"
     : "Hi, I'm interested in your clear dessert packaging products. Please send me more information."
   );
@@ -346,6 +351,29 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     };
     prefillProduct();
+    // Show guidance only for the selected catalogue item. Leave the buyer's message editable and untouched.
+    if (metalEnquiry && form.id === "contact-inquiry-form") {
+      const field = form.elements.namedItem("product");
+      const message = form.elements.namedItem("message");
+      const tip = document.createElement("small");
+      tip.id = "metal-quote-tip";
+      tip.textContent = foilEnquiry
+        ? (foilColor ? foilColor + " pan. " : "") + "Minimum 2,500 sets. Each set includes one 200 ml foil pan and one clear lid. Include your quantity and delivery postcode."
+        : metalSelection === "Metal tiramisu gift tin with custom printed sleeve"
+          ? "Include the tin size, quantity per design, sleeve or print preference, insert needs and delivery country."
+          : metalSelection === "Rectangular aluminum foil tiramisu tray with clear lid"
+            ? "Include the tray size, number of pan and lid sets and delivery country."
+            : "Include your portion size, topping height, insert needs, set quantity and delivery country.";
+      message.before(tip);
+      const refreshTip = () => {
+        tip.hidden = field.value.trim() !== metalSelection;
+        if (tip.hidden) message.removeAttribute("aria-describedby");
+        else message.setAttribute("aria-describedby", tip.id);
+      };
+      field.addEventListener("input", refreshTip);
+      form.addEventListener("reset", () => queueMicrotask(refreshTip));
+      refreshTip();
+    }
     let formStarted = false;
     form.addEventListener("input", () => {
       if (formStarted) return;
