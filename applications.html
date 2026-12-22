@@ -30,6 +30,7 @@
   </script>
   <link rel="stylesheet" href="/assets/css/site-components.css" />
   <link rel="stylesheet" href="/assets/css/event-serving.css" />
+  <link rel="stylesheet" href="/assets/css/metal-ordering.css">
 </head>
 <body>
   <!-- shared:site-header:start -->
@@ -101,21 +102,28 @@
 
   <section id="pedestal-bowls" aria-labelledby="bowl-title">
     <div class="container split">
-      <figure>
-        <img src="/assets/img/applications/stainless-pedestal-tiramisu-event.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Tiramisu with a CHEERS cocoa stencil in a stainless steel pedestal bowl beside small dessert cups" />
-        <figcaption>Event display example. Ask about individual cups separately.</figcaption>
+      <figure class="tin-gallery">
+        <img id="tin-photo" src="/assets/img/applications/stainless-pedestal-tiramisu-event.webp" width="1254" height="1254" loading="lazy" decoding="async" alt="Pedestal bowl of tiramisu with CHEERS in cocoa beside individual dessert cups">
+        <div class="tin-views" role="group" aria-label="Event display examples">
+          <a href="/assets/img/applications/stainless-pedestal-tiramisu-event.webp" data-caption="Celebration display. Ask about individual cups separately." aria-current="true"><img src="/assets/img/applications/stainless-pedestal-tiramisu-event.webp" alt="Pedestal bowl of tiramisu with CHEERS in cocoa beside individual dessert cups" width="60" height="60" loading="lazy"></a>
+          <a href="/assets/img/applications/brunch-tiramisu-pedestal-bowl.webp" data-caption="Brunch display. Stencils and accessories are separate."><img src="/assets/img/applications/brunch-tiramisu-pedestal-bowl.webp" alt="BRUNCH lettering in cocoa on tiramisu in a footed metal bowl at a breakfast table" width="60" height="60" loading="lazy"></a>
+        </div>
+        <figcaption aria-live="polite">Celebration display. Ask about individual cups separately.</figcaption>
       </figure>
       <div class="event-copy">
-        <p class="event-model">NX-309 &nbsp; · &nbsp; Event service</p>
-        <h2 id="bowl-title">Stainless steel tiramisu bowl for events</h2>
-        <p>Use a pedestal bowl as the centerpiece of a wedding or brunch dessert table. Staff can portion tiramisu into individual cups as guests arrive.</p>
-        <dl>
-          <div><dt>Rim diameter</dt><dd>39 cm (15.35 in)</dd></div>
-          <div><dt>Overall height</dt><dd>24.5 cm (9.65 in)</dd></div>
-          <div><dt>Quote unit</dt><dd>Per bowl. Confirm the minimum order and any accessories separately.</dd></div>
-        </dl>
-        <p>Check the table space and room for the serving spoon. For a guest count, weigh a trial batch at your serving depth and divide the usable weight by your portion weight. Confirm capacity on a sample.</p>
-        <div class="event-links"><a class="btn" href="/contact?product=NX-309%20stainless%20steel%20pedestal%20bowl%20for%20event%20service#contact-inquiry-form">Request a bowl quote</a><a class="event-link" href="/mini-aluminum-loaf-pans-with-lids">See lidded takeaway pans</a></div>
+        <p class="event-model">Event service</p>
+        <h2 id="bowl-title">Stainless steel tiramisu bowls for events</h2>
+        <p>For a wedding or brunch buffet, leave room for the serving spoon and individual cups. The NX-310 takes up 3.7 cm less width at the rim than the NX-309.</p>
+        <table class="bowl-sizes" aria-label="Pedestal bowl dimensions">
+          <thead><tr><th scope="col">Model</th><th scope="col">Rim diameter</th><th scope="col">Overall height</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">NX-309</th><td>39 cm <span>(15.35 in)</span></td><td>24.5 cm <span>(9.65 in)</span></td></tr>
+            <tr><th scope="row">NX-310</th><td>35.3 cm <span>(13.90 in)</span></td><td>22.5 cm <span>(8.86 in)</span></td></tr>
+          </tbody>
+        </table>
+        <p>For a guest count, weigh a trial batch at your serving depth and divide the usable weight by your portion weight. Confirm working capacity on a sample.</p>
+        <p>Request a price per bowl and confirm the minimum order. For takeaway, see <a class="event-link" href="/mini-aluminum-loaf-pans-with-lids">pans with lids</a>.</p>
+        <div class="event-links"><a class="btn" href="/contact?product=NX-309%20stainless%20steel%20pedestal%20bowl%20for%20event%20service#contact-inquiry-form">Quote NX-309</a><a class="btn" href="/contact?product=NX-310%20stainless%20steel%20pedestal%20bowl%20for%20event%20service#contact-inquiry-form">Quote NX-310</a></div>
       </div>
     </div>
   </section>
@@ -202,5 +210,6 @@
   </a>
   <script src="assets/js/main.js"></script>
   <script src="/assets/js/site-components.js" defer></script>
+<script src="/assets/js/metal-tiramisu-gallery.js" defer></script>
 </body>
 </html>

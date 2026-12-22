@@ -78,7 +78,9 @@ document.addEventListener("DOMContentLoaded", function () {
   const foilName = "N214(166) - 200 ml mini aluminum loaf pan with clear lid";
   const foilColor = ["Gold", "White", "Blue", "Red", "Pink"].find(color => metalSelection === foilName + " - " + color);
   const foilEnquiry = metalSelection === foilName || !!foilColor;
-  const eventBowl = metalSelection === "NX-309 stainless steel pedestal bowl for event service";
+  const eventBowl = ["NX-309", "NX-310"].some(model =>
+    metalSelection === model + " stainless steel pedestal bowl for event service"
+  );
   const metalEnquiry = eventBowl || foilEnquiry || [
     "Metal tiramisu boxes",
     "Metal tiramisu tin with clasp lid and fitted insert",

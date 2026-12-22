@@ -152,7 +152,7 @@ const applyArticleEnquiryContext = () => {
     'tiramisu-container-wholesale-buying-guide': {
       product: 'Wholesale tiramisu container order',
       application: 'Wholesale tiramisu container procurement',
-      fields: ['Model or finished dessert dimensions', 'Plastic sets per model (1 box and 1 matching lid per set)', 'Oval glass dishes in pieces, if needed', 'Printed accessories and quantity per design, if needed', 'Destination country, postcode and required arrival date', 'Sample and document requirements']
+      fields: ['Model or finished dessert dimensions', 'Plastic sets per model (1 box and 1 matching lid per set)', 'For metal packs, pan or tin size, matching lid, insert if needed and quantity per design', 'Oval glass dishes in pieces, if needed', 'Printed accessories and quantity per design, if needed', 'Destination country, postcode and required arrival date', 'Sample and document requirements']
     },
     'how-to-test-tiramisu-packaging-samples': {
       product: 'Tiramisu packaging sample review',
@@ -188,7 +188,7 @@ const applyArticleEnquiryContext = () => {
     'custom-dessert-packaging-guide': {
       product: 'Tiramisu box paper sleeve or logo label',
       application: 'Branded tiramisu container quotation',
-      fields: ['Selected container and lid SKU', 'Sleeve or label design, dimensions and artwork', 'Quantity per design and packing process', 'Destination postcode and sample requirement']
+      fields: ['Selected container and lid SKU', 'For clasp tins, closed width across the clasps and sleeve removal direction', 'Sleeve or label design, dimensions and artwork', 'Quantity per design and packing process', 'Destination postcode and sample requirement']
     },
     'how-to-use-acrylic-cocoa-stencils': {
       product: 'Tiramisu cocoa stencil and container',
