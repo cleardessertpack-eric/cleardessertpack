@@ -25,6 +25,7 @@ if (html.includes('<main class="product-index">')) {
     throw new Error('Check product count and unique product IDs.');
   }
   console.log(`Preserved ${total} static cards in the products collection.`);
+  require('./wholesale-prices.cjs')(root);
   process.exit(0);
 }
 for (const material of ['PS', 'PET']) {

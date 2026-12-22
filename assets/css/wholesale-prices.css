@@ -1,0 +1,46 @@
+/* Keep wholesale terms next to the collection and quantities next to each price. */
+.price-note {
+  margin:0 0 24px; padding:13px 17px;
+  border-radius:9px; background:var(--cream);
+  color:var(--muted); font:400 14px/1.55 var(--sans);
+}
+.product-index-collection .price-note { margin:18px 0 0 }
+.price-note strong { color:var(--coffee); margin-right:5px }
+.sku-price {
+  margin-top:auto; padding-top:12px;
+  color:var(--muted); font:500 14px/1.5 var(--sans);
+  font-variant-numeric:tabular-nums; max-width:365px;
+}
+.sku-price::before {
+  content:""; display:block; border-top:1px solid var(--line); margin-bottom:9px;
+}
+.sku-price strong,.pan-prices strong { color:var(--clay); font-weight:700; white-space:nowrap }
+.sku-price strong { font-size:18px; letter-spacing:-.02em }
+.sku-price .price-unit { white-space:nowrap; font-weight:500 }
+.sku-price > span:not(.price-unit),.pan-prices span { display:block }
+.sku-price summary {
+  cursor:pointer; width:fit-content; max-width:100%;
+  color:var(--coffee); font-weight:600; padding:3px 0;
+}
+.sku-price summary::marker { color:var(--clay); font-size:.83em }
+.sku-price summary:hover { text-decoration:underline; text-underline-offset:3px }
+.sku-price table { min-width:0; border-collapse:collapse; width:100%; margin:4px 0; font:inherit; color:var(--ink) }
+.sku-price :is(th,td) { padding:5px 3px; border:0; border-bottom:1px solid var(--line); text-align:left }
+.sku-price th { background:var(--cream); color:var(--coffee); font-family:inherit }
+.sku-price :is(th,td):last-child { text-align:right; padding-left:7px; white-space:nowrap }
+.sku-price small,.pan-prices small { display:block; font-size:13px; line-height:1.45; margin-top:6px; color:var(--muted) }
+.wholesale-product .sku-price + .wholesale-product-actions { margin-top:0; padding-top:12px }
+.tin-specs .pan-prices { grid-template-columns:1fr; gap:5px }
+.pan-prices span + span { margin-top:4px }
+@media(max-width:520px) {
+  .price-note { padding:12px 14px }
+  .price-note strong { display:block; margin-bottom:4px }
+  .sku-price { font-size:13px }
+  .sku-price strong { font-size:15px }
+  .sku-price table { font-size:12px }
+  .sku-price :is(th,td) { padding-inline:1px }
+}
+@media(max-width:380px) {
+  .sku-price strong { font-size:14px }
+  .sku-price .price-unit { font-size:12px }
+}
