@@ -1,0 +1,8 @@
+#gift-details:not([hidden]){display:grid;grid-template-columns:1.45fr 1fr 1fr;gap:14px;max-width:840px;margin:20px 0 12px}
+#gift-details .cdp-field{min-width:0}
+#gift-details label{font-size:14px;font-weight:700;color:var(--coffee)}
+#gift-details :is(select,input){width:100%;min-width:0;min-height:46px;padding:10px 12px;border:1px solid var(--line,#dbcdc1);color:var(--coffee);border-radius:9px;font:inherit;background:white}
+#gift-details p{grid-column:1/-1;font-size:14px}
+#gift-tin-options #gift-next{margin-top:14px}
+@media(max-width:760px){#gift-details:not([hidden]){grid-template-columns:1fr 1fr}#gift-details .cdp-field:first-child{grid-column:1/-1}}
+@media(max-width:510px){#gift-details:not([hidden]){grid-template-columns:1fr}}

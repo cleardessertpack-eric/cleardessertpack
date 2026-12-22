@@ -37,7 +37,22 @@
   const count = root.querySelector('#resource-count');
   const empty = root.querySelector('.resource-empty');
   const nav = root.querySelector('.resource-pagination');
-  const normalize = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+  // Use the same SKU, count, spelling and unit conventions for cards and searches.
+  function normalize(value) {
+    return value.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/\bn214[\s(-]*166\b\)?/g, 'n214')
+      .replace(/\b(\d{1,3}),(\d{3})\b/g, '$1$2')
+      .replace(/\b(\d+)\s*(ml|g)\b/g, '$1 $2')
+      .replace(/\balumini?um\b/g, 'foil')
+      .replace(/\b(tin|clasp|pan|lid|set|carton|insert|sample|sleeve)s\b/g, '$1')
+      .replace(/\bboxes\b/g, 'box')
+      .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+  // "Tin" must not match "testing" or "counting". Keep partial search for other words.
+  function matchesWord(text, word) {
+    return /^(tin|pan|n214|\d+)$/.test(word)
+      ? text.includes(' ' + word + ' ') : text.includes(word);
+  }
   let index, revision = 0, oldest = false;
 
   // Fetch the full catalogue only when searching, sorting or restoring a filter.
@@ -49,7 +64,11 @@
     return [...template.content.querySelectorAll('.resource-card')].map(card => ({
       card, date: Date.parse(card.dataset.published),
       topics: card.dataset.topics.split(' '),
-      text: normalize(card.querySelector('.resource-card-body').textContent)
+      text: ' ' + normalize([
+        ...Array.from(card.querySelector('.resource-card-body').children, child => child.textContent),
+        card.dataset.search || '',
+        card.dataset.topics.split(' ').includes('metal') ? 'metal packaging' : ''
+      ].join(' ')) + ' '
     }));
   }
   function syncPage(page, entries) {
@@ -95,7 +114,7 @@
     const words = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
     const matches = entries.filter(entry =>
       (!selected.length || selected.some(t => entry.topics.includes(t))) &&
-      words.every(word => entry.text.includes(word)));
+      words.every(word => matchesWord(entry.text, word)));
     if (oldest) matches.sort((a,b) => a.date - b.date);
     page = Math.min(page, Math.ceil(matches.length / pageSize) || 1);
     grid.replaceChildren(...matches.slice((page - 1) * pageSize, page * pageSize).map(e => e.card));

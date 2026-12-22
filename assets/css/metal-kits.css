@@ -1,0 +1,8 @@
+.kits-page #metal-options{margin-top:38px;scroll-margin-top:110px}
+.kits-page #metal-options .kit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kits-page #metal-options .kit-card{display:grid;grid-template-columns:36% minmax(0,1fr);align-items:center}
+.kits-page #metal-options .kit-card-photo{height:auto;aspect-ratio:1;border-radius:inherit}
+@media(max-width:1040px){.kits-page #metal-options .kit-card{grid-template-columns:1fr}.kits-page #metal-options .kit-card-photo{width:100%;max-width:310px;justify-self:center}}
+@media(max-width:640px){.kits-page #metal-options .kit-grid{grid-template-columns:1fr}}
+.kits-page #metal-options .kit-card-photo{border-radius:12px}
+@media(min-width:1041px){.kits-page #metal-options .kit-card{column-gap:20px}.kits-page #metal-options .kit-card-content{padding:0}}

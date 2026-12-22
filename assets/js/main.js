@@ -371,10 +371,10 @@ document.addEventListener("DOMContentLoaded", function () {
         : foilEnquiry
         ? (foilColor ? foilColor + " pan. " : "") + "Minimum order of 1 carton (2,500 sets). Each set includes one 200 ml foil pan and one clear PET lid. Include your carton quantity and delivery postcode."
         : metalSelection === "Metal tiramisu gift tin with custom printed sleeve"
-          ? "Include the tin size, quantity per design, sleeve or print preference, insert needs and delivery country."
+          ? "We quote plain tins and printed paper sleeves separately. Direct printing on the tin is currently unavailable. Include your size, quantities by design, insert needs and delivery country."
           : metalSelection === "Rectangular aluminum foil tiramisu tray with clear lid"
             ? "Include the tray size, number of pan and lid sets and delivery country."
-            : "Include your portion size, topping height, insert needs, set quantity and delivery country.";
+            : "Include your portion size, topping height, insert needs, set quantity and delivery country. For clasp tins, ask for a separate paper sleeve quote. Direct printing on the tin is currently unavailable.";
       message.before(tip);
       // Store original destinations after the site's standard CC is applied.
       // A change to the product restores the same links as an ordinary Contact visit.

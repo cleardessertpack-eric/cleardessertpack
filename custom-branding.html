@@ -94,6 +94,7 @@
 }</script>
   <link rel="stylesheet" href="/assets/css/site-components.css" />
   <link rel="stylesheet" href="/assets/css/buyer-guides.css" />
+<link rel="stylesheet" href="/assets/css/gift-tin-brief.css">
 </head>
 <body>
   <!-- shared:site-header:start -->
@@ -198,12 +199,19 @@
       </div>
       <section class="gift-options" id="gift-tin-options" aria-labelledby="gift-options-title">
         <h2 id="gift-options-title">Branding a metal tiramisu gift tin</h2>
-        <p>Start with the <a href="/metal-tiramisu-boxes#tin-sizes">tin size</a> and the number of gifts per design. Tell us whether the tin will hold a sealed pack, a fitted insert or the dessert itself. For direct filling, confirm the contact surface and documentation before approving a sample.</p>
+        <p>We quote plain clasp tins and printed paper sleeves separately. We do not currently print directly on the tin.</p>
         <div class="gift-methods">
-          <div><h3>Label or paper sleeve</h3><p>For seasonal designs, try a label on the flat lid or a sleeve around the closed tin. Test a paper mock-up with the insert in place. Slide it past the clasps and check the fold position.</p></div>
-          <div><h3>Printing on the tin</h3><p>For repeat orders, send the artwork, print area and color references. Ask about minimums per design, setup charges and the cost of a printed sample. Compare both options at the same order quantity.</p></div>
+          <div><h3>Plain tin and clasp lid</h3><p>Choose a <a href="/metal-tiramisu-boxes#tin-sizes">reference size</a> and finish. Tell us if you need an insert. For direct filling, check the <a href="/factory#metal-documents">contact surfaces</a> before approving a sample.</p></div>
+          <div><h3>Printed paper sleeve</h3><p>List the gifts per design. Check the sleeve on the closed tin, including the clasps. Ask for the minimum, order multiple and setup cost for each design.</p></div>
         </div>
-        <a class="btn" href="/contact?product=Metal%20tiramisu%20gift%20tin%20with%20custom%20printed%20sleeve#contact-inquiry-form">Request a gift tin sleeve quote</a>
+        <p>Using one tin for two designs? Ask us to confirm whether we can combine the tin quantities. <a href="/custom-dessert-packaging-guide#tin-quantities">Compare order quantities and spare stock</a>.</p>
+        <div id="gift-details" role="group" aria-label="Optional gift tin quote details" hidden>
+          <div class="cdp-field"><label for="gift-size">Tin size · L × W × H</label><select id="gift-size"><option value="">Size to confirm</option><option value="150x60x65mm">150 × 60 × 65 mm</option><option value="145x110x55mm">145 × 110 × 55 mm</option><option value="185x105x65mm">185 × 105 × 65 mm</option><option value="120x120x95mm">120 × 120 × 95 mm</option></select></div>
+          <div class="cdp-field"><label for="gift-a">Gifts · design A</label><input id="gift-a" type="text" inputmode="numeric" autocomplete="off" placeholder="Quantity"></div>
+          <div class="cdp-field"><label for="gift-b">Gifts · design B</label><input id="gift-b" type="text" inputmode="numeric" autocomplete="off" placeholder="If needed"></div>
+          <p>Optional. Review the details or add more designs on the next page before sending.</p>
+        </div>
+        <a class="btn" id="gift-next" href="/contact?product=Metal%20tiramisu%20gift%20tin%20with%20custom%20printed%20sleeve#contact-inquiry-form">Request a gift tin sleeve quote</a>
       </section>
       <p class="branding-gallery-note">Have a logo, box size or event theme in mind? <a href="#quote">Tell us what you need for a custom quote →</a></p>
     </div>
@@ -437,5 +445,7 @@
   <script src="assets/js/main.js"></script>
   <script src="assets/js/custom-branding.js?v=20261219" defer></script>
   <script src="/assets/js/site-components.js" defer></script>
+<script src="/assets/js/gift-tin-brief.js" defer></script>
+<script src="/assets/js/metal-order-units.js" defer></script>
 </body>
 </html>
