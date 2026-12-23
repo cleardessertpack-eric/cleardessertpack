@@ -14,7 +14,7 @@ const MAX_LENGTHS = {
   country: 100,
   contact: 200,
   product: 200,
-  item_no: 100,
+  item_no: 200,
   custom_options: 400,
   application: 200,
   logo_files: 200,
