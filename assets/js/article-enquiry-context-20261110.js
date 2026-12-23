@@ -2,6 +2,66 @@
 const applyArticleEnquiryContext = () => {
   if (window.location.pathname.replace(/\/$/, '') !== '/contact') return;
   const contexts = {
+  "cake-slice-containers-for-tiramisu": {
+    "product": "Individual cake slice containers",
+    "application": "How to Choose Cake Slice Containers for Rectangular Tiramisu",
+    "fields": [
+      "Usable slab size and cutting grid",
+      "Largest slice with board, tab and topping (L × W × H in mm)",
+      "Preferred tin or clear box and sets required",
+      "Destination country and postal code"
+    ]
+  },
+  "tamper-evident-labels-for-dessert-boxes": {
+    "product": "Chilled dessert boxes and labels",
+    "application": "How to Choose Tamper-Evident Labels for Chilled Dessert Boxes",
+    "fields": [
+      "Box model, lid and quantity in sets",
+      "Surface temperature and moisture at application",
+      "Seal position, artwork and opening signal required",
+      "Destination country and postal code"
+    ]
+  },
+  "mini-loaf-pan-lid-compatibility": {
+    "product": "N214(166) foil pan and PET lid",
+    "application": "How to Match Mini Loaf Pans With Lids Across Two Deliveries",
+    "fields": [
+      "Pan and lid codes, colors and lot numbers",
+      "Pairings tested and counts of remaining parts",
+      "Complete sets or replacement parts requested",
+      "Destination country and postal code"
+    ]
+  },
+  "cake-box-size-for-cake-boards": {
+    "product": "Round PET boxes with handles",
+    "application": "Will an 8- or 10-Inch Cake Board Fit a Box With a Handle?",
+    "fields": [
+      "Board diameter and maximum span with tab (mm)",
+      "Packed height, total weight and carrying conditions",
+      "HK-2380 or HK-2680 and sets needed",
+      "Destination country and postal code"
+    ]
+  },
+  "wedding-tiramisu-bowl-portions": {
+    "product": "Stainless steel pedestal bowls",
+    "application": "How to Choose a Tiramisu Bowl for a 100-Guest Wedding",
+    "fields": [
+      "Event date, stations and servings per station",
+      "Available counter space and measured trial yield",
+      "NX-309 or NX-310 and number of empty bowls",
+      "Destination country and postal code"
+    ]
+  },
+  "oval-glass-dish-replacement-lid": {
+    "product": "Oval glass dish and cover compatibility",
+    "application": "How to Measure an Oval Glass Dish for a Replacement Lid",
+    "fields": [
+      "Dish model, lot and old cover code if known",
+      "Seating length and width, measuring height and edge profile",
+      "Number of dishes and covers needed separately",
+      "Destination country and postal code"
+    ]
+  },
   "filling-tiramisu-containers-clean-layers": {
     "product": "Filling & presentation — tiramisu containers",
     "application": "How to Fill Tiramisu Containers with Clean, Visible Layers",
