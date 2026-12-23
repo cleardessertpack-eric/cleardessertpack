@@ -48,3 +48,6 @@
 @media(max-width:380px){
   .product-index .product-index-materials button{font-size:13px;padding:10px 8px;gap:4px}
 }
+@media(max-width:540px){
+  .product-index-materials [data-material-filter="all"]{grid-column:1/-1}
+}

@@ -95,3 +95,19 @@
 .collection-faq summary::-webkit-details-marker{display:none}
 .collection-faq .buyer-answer{padding:0 0 15px}
 .collection-faq .buyer-answer p{margin:0}
+
+/* The two serving bowls share the existing catalogue cards and list view. */
+.metal-range .bowl-catalogue{border-top:1px solid var(--line)}
+.pedestal-grid[data-view="grid"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pedestal-grid .wholesale-product h3 a{color:inherit;text-decoration:none}
+.pedestal-grid .wholesale-product h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.product-index .pedestal-grid .wholesale-product h3{min-height:0}
+@media(min-width:981px){
+  .pedestal-grid[data-view="grid"]{column-gap:clamp(24px,3vw,48px)}
+  .pedestal-grid[data-view="grid"] .wholesale-product{display:grid;grid-template-columns:43% minmax(0,1fr);gap:clamp(15px,1.6vw,26px);align-items:center}
+  .pedestal-grid[data-view="grid"] .wholesale-product .wholesale-product-details{padding:0}
+}
+@media(max-width:590px){
+  .product-index .pedestal-grid[data-view="grid"] .wholesale-product-actions{display:grid;gap:0;text-align:center}
+  .product-index .pedestal-grid[data-view="grid"] .details-link{padding-block:10px}
+}

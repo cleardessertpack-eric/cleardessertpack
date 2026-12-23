@@ -28,7 +28,7 @@ function cartonPrices() {
 function card(key, metal) {
   const row = prices[key];
   if (!row) {
-    if (!/^(tin-(150x60x65|145x110x55|185x105x65|120x120x95)mm|clasp-tins|gift-tins)$/.test(key)) {
+    if (!/^(tin-(150x60x65|145x110x55|185x105x65|120x120x95)mm|clasp-tins|gift-tins|nx-309|nx-310)$/.test(key)) {
       throw new Error('Missing wholesale reference for ' + key);
     }
     return '<div class="sku-price"><strong>Price on request</strong></div>';

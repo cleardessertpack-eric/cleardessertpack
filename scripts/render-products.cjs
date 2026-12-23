@@ -14,7 +14,7 @@ for (const file of ['products-data.js', 'product-renderer.js']) {
 let html = fs.readFileSync(path.join(root, 'products.html'), 'utf8');
 // The redesigned catalogue already contains its cards in the HTML source.
 if (html.includes('<main class="product-index">')) {
-  const expected = { ps: 16, pet: 3, glass: 5, tin: 4, foil: 1 };
+  const expected = { ps: 16, pet: 3, glass: 5, tin: 4, foil: 1, bowl: 2 };
   const cards = [...html.matchAll(/<article class="wholesale-product" id="([^"]+)" data-material="([^"]+)"/g)];
   for (const [key, count] of Object.entries(expected)) {
     const found = cards.filter(([, , material]) => material === key).length;

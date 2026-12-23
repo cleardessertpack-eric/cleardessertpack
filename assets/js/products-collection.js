@@ -15,11 +15,13 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.materialFilter === material)));
     count.textContent = shown + (shown === 1 ? ' option' : ' options');
-    // Only the four clasp tins lack listed volumes. Leave every material in its own group.
+    // Offer volume sorting only when the visible selection has a listed capacity.
+    const hasCapacity = groups.some(group => !group.hidden &&
+      originals.get(group).some(card => Number(card.dataset.capacity) > 0));
     for (const option of sort.options) {
-      if (option.value.startsWith('capacity-')) option.disabled = material === 'tin';
+      if (option.value.startsWith('capacity-')) option.disabled = !hasCapacity;
     }
-    if (material === 'tin' && sort.value.startsWith('capacity-')) {
+    if (!hasCapacity && sort.value.startsWith('capacity-')) {
       sort.value = 'featured';
       sortCards('featured');
     }

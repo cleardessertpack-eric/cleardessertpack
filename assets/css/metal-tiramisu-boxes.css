@@ -71,3 +71,8 @@
   .metal-range .formats .wholesale-product-actions .btn { width:auto; padding-inline:14px }
   .metal-range .formats .details-link { display:inline-flex; align-items:center; min-height:44px }
 }
+@media(max-width:500px), (min-width:761px) and (max-width:980px){
+  .metal-range .hero-actions{justify-content:space-around;gap:8px 14px}
+  .metal-range .hero-actions .btn{flex-basis:100%}
+  .metal-range .hero-actions .text-link{padding-block:10px}
+}
