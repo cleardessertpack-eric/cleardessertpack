@@ -210,6 +210,8 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
   .inquiry-grid{grid-template-columns: .7fr 1fr}
   .cdp-inquiry{padding:20px}
   .cdp-form-grid{grid-template-columns:1fr}
+}
+@media(max-width:1100px){
   #chart thead{display:block;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   #chart table,#chart tbody{display:block}
   #chart tbody tr{display:grid;grid-template-columns:1fr 1fr 1.2fr auto;gap:4px 10px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -414,7 +416,7 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
 #metal-range,#glass-dishes{border-top:1px solid var(--line);padding-block:clamp(34px,3.35vw,56px)}
 .metal-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
 .metal-cards article{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
-.metal-cards a{display:block;width:100%}
+.metal-cards article>a{display:block;width:100%}
 .metal-cards img,.dish-layout img{width:100%;border-radius:12px;background:var(--paper)}
 .metal-cards img{aspect-ratio:1;object-fit:contain;border:1px solid var(--line)}
 .metal-cards h3{margin-top:16px;font-size:clamp(17px,1.52vw,22px)}
@@ -462,6 +464,53 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
   .dish-options{gap:5px}
   .dish-options label{font-size:14px;min-height:44px}
   .dish-picker button{width:100%;min-height:44px}
+}
+.home-price{display:block;font-weight:500;font-size:14px;line-height:1.4;color:var(--muted);font-variant-numeric:tabular-nums}
+.home-price strong{font-size:16px;color:var(--clay);font-weight:700;letter-spacing:-.015em}
+.home-price small,#chart .home-price small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:3px}
+.home-price a{white-space:nowrap;color:var(--clay);text-underline-offset:3px;text-decoration:underline;text-decoration-color:#cfb6a9}
+.home-price a:hover{color:var(--coffee);text-decoration-color:currentColor}
+.price-terms{font-size:14px;line-height:1.55;color:var(--muted);margin-top:18px}
+#specs .price-terms{margin-top:5px}
+.handle-card p{margin-bottom:8px}
+.handle-card .home-price{margin:0 0 13px}
+#gallery .home-price{margin-top:9px}
+.metal-cards article p{margin-bottom:10px}
+.metal-cards .home-price{margin-top:auto;min-height:44px}
+.metal-cards button{margin-top:13px}
+.dish-specs .home-price{margin-top:10px}
+.dish-specs .home-price small{display:inline;margin-left:10px;font-size:14px}
+#chart .home-price strong{font-size:15px}
+#chart .home-price{font-size:13px}
+@media(min-width:1101px) and (max-width:1250px){
+  #chart th,#chart td{padding:14px 7px}
+  #chart .use{font-size:14px}
+}
+@media(min-width:681px) and (max-width:1100px){
+  #chart .price-cell{grid-area:3/1/4/4;margin-top:4px}
+  #chart .price-cell small{display:inline;margin-left:12px}
+  #chart .use{grid-row:4}
+  #chart .add{grid-area:1/4/5/5}
+}
+@media(max-width:680px){
+  #chart .dims{grid-area:3/1/4/3}
+  #chart .dims small{display:inline;margin-left:10px}
+  #chart .use{grid-area:4/1/5/3;margin:0 0 4px}
+  #chart tr .price-cell{grid-area:5/1;white-space:normal}
+  #chart .add{grid-area:5/2}
+  .home-price,#chart .home-price{font-size:12px}
+  .home-price strong,#chart .home-price strong{font-size:15px}
+  .home-price small,#chart .home-price small{font-size:12px}
+  .handle-card .home-price{margin-bottom:10px}
+  .price-terms{font-size:13px}
+  .metal-cards .home-price{min-height:42px}
+  .dish-specs .home-price small{font-size:13px}
+}
+@media(max-width:370px){
+  #chart .add button{min-width:0;width:100%;padding-inline:5px;font-size:13px}
+  #chart .home-price strong,#gallery .home-price strong,.metal-cards .home-price strong{font-size:13px}
+  #chart .dims small{font-size:12px;margin-left:6px}
+  .home-price small,#chart .home-price small{font-size:12px}
 }
 </style>
 
@@ -690,16 +739,16 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
       <a class="handle-photo" href="/products#hk-2380"><img loading="lazy" decoding="async" width="1200" height="1200" src="/assets/img/products/hk-2380-round-pet-dessert-box-with-handle-1800ml.webp" alt="HK-2380 clear round PET dessert box with a brown carry handle, 1800 ml, 23 cm diameter"></a>
       <div>
         <h3><a href="/products#hk-2380">HK-2380</a></h3>
-        <p><strong>1,800 ml</strong> · 60.9 fl oz<span>Ø23 × 8 cm</span><span>MOQ 24 sets</span></p>
-        <button type="button" data-model="HK-2380" aria-pressed="false">+ Add to Quote</button>
+        <p><strong>1,800 ml</strong> · 60.9 fl oz<span>Ø23 × 8 cm</span></p>
+        <!-- home-price:hk-2380 --><span class="home-price"><strong>US$3.20</strong> / set <small>At 24 sets (MOQ)</small></span><!-- /home-price --><button type="button" data-model="HK-2380" aria-pressed="false">+ Add to Quote</button>
       </div>
     </article>
     <article class="handle-card">
       <a class="handle-photo" href="/products#hk-2680"><img loading="lazy" decoding="async" width="1200" height="1200" src="/assets/img/products/hk-2680-round-pet-dessert-box-with-handle-3000ml.webp" alt="HK-2680 clear round PET dessert box with a brown carry handle, 3000 ml, 26 cm diameter"></a>
       <div>
         <h3><a href="/products#hk-2680">HK-2680</a></h3>
-        <p><strong>3,000 ml</strong> · 101.4 fl oz<span>Ø26 × 8 cm</span><span>MOQ 12 sets</span></p>
-        <button type="button" data-model="HK-2680" aria-pressed="false">+ Add to Quote</button>
+        <p><strong>3,000 ml</strong> · 101.4 fl oz<span>Ø26 × 8 cm</span></p>
+        <!-- home-price:hk-2680 --><span class="home-price"><strong>US$5.00</strong> / set <small>At 12 sets (MOQ)</small></span><!-- /home-price --><button type="button" data-model="HK-2680" aria-pressed="false">+ Add to Quote</button>
       </div>
     </article>
   </div>
@@ -719,31 +768,32 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
     </div>
   </div>
   <div id="chart">
-    <table><thead><tr><th>Model</th><th>Capacity</th><th>Outside dimensions</th><th>Base</th><th>Sets/carton</th><th>Suggested use</th><th><span class="sr">Add model to quote</span></th></tr></thead><tbody><tr data-group="single"><th scope="row"><a href="/products#ssm-002">SSM-002</a><small>Compact sampler</small></th><td class="cap">8.1 fl oz<small>240 ml</small></td><td class="dims">4.65 × 2.36 × 2.01 in<small>11.8 × 6 × 5.1 cm</small></td><td class="resin">PS</td><td class="count">294<span> sets/carton</span></td><td class="use">Tasting flights, mini éclairs and dessert bars</td><td class="add"><button type="button" data-model="SSM-002" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="single"><th scope="row"><a href="/products#ssm-012">SSM-012</a><small>Tall single serve</small></th><td class="cap">11.8 fl oz<small>350 ml</small></td><td class="dims">4.65 × 2.36 × 2.76 in<small>11.8 × 6 × 7 cm</small></td><td class="resin">PS</td><td class="count">225<span> sets/carton</span></td><td class="use">Layered tiramisu with tall toppings</td><td class="add"><button type="button" data-model="SSM-012" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="single"><th scope="row"><a href="/products#ssm-004">SSM-004</a><small>Square single serve</small></th><td class="cap">15.2 fl oz<small>450 ml</small></td><td class="dims">3.74 × 3.74 × 2.48 in<small>9.5 × 9.5 × 6.3 cm</small></td><td class="resin">PS</td><td class="count">200<span> sets/carton</span></td><td class="use">Square café portions and chilled grab-and-go displays</td><td class="add"><button type="button" data-model="SSM-004" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="single"><th scope="row"><a href="/products#ssm-016">SSM-016</a><small>Round single serve</small></th><td class="cap">16.9 fl oz<small>500 ml</small></td><td class="dims">Ø4.80 × 2.17 in<small>Ø12.2 × 5.5 cm</small></td><td class="resin">PS</td><td class="count">147<span> sets/carton</span></td><td class="use">Round mousse cakes and cheesecakes</td><td class="add"><button type="button" data-model="SSM-016" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="single"><th scope="row"><a href="/products#ssm-045">SSM-045</a><small>Standard portion</small></th><td class="cap">20.3 fl oz<small>600 ml</small></td><td class="dims">6.30 × 5.12 × 1.89 in<small>16 × 13 × 4.8 cm</small></td><td class="resin">PS</td><td class="count">117<span> sets/carton</span></td><td class="use">Low-profile mousse slices and brownies</td><td class="add"><button type="button" data-model="SSM-045" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="family"><th scope="row"><a href="/products#sm-040">SM-040</a><small>Medium retail</small></th><td class="cap">42.3 fl oz<small>1,250 ml</small></td><td class="dims">7.87 × 5.35 × 2.17 in<small>20 × 13.6 × 5.5 cm</small></td><td class="resin">PS</td><td class="count">45<span> sets/carton</span></td><td class="use">Retail packs for supermarket chillers</td><td class="add"><button type="button" data-model="SM-040" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="family"><th scope="row"><a href="/products#e1300">E1300</a><small>PET retail box</small></th><td class="cap">44.0 fl oz<small>1,300 ml</small></td><td class="dims">7.09 × 5.12 × 2.52 in<small>18 × 13 × 6.4 cm</small></td><td class="resin">PET</td><td class="count">96<span> sets/carton</span></td><td class="use">Chilled delivery trials for retail tiramisu</td><td class="add"><button type="button" data-model="E1300" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="family"><th scope="row"><a href="/products#hk-21157">HK-21157</a><small>Family size</small></th><td class="cap">60.9 fl oz<small>1,800 ml</small></td><td class="dims">8.27 × 5.91 × 2.76 in<small>21 × 15 × 7 cm</small></td><td class="resin">PS</td><td class="count">72<span> sets/carton</span></td><td class="use">Family portions and holiday pre-orders</td><td class="add"><button type="button" data-model="HK-21157" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="catering"><th scope="row"><a href="/products#hk-28188">HK-28188</a><small>Large sharing box</small></th><td class="cap">135.3 fl oz<small>4,000 ml</small></td><td class="dims">11.02 × 7.09 × 3.15 in<small>28 × 18 × 8 cm</small></td><td class="resin">PS</td><td class="count">28<span> sets/carton</span></td><td class="use">Wedding dessert tables and sharing trays</td><td class="add"><button type="button" data-model="HK-28188" aria-pressed="false">+ Add to Quote</button></td></tr>
-<tr data-group="catering"><th scope="row"><a href="/products#hk-034">HK-034</a><small>Catering tray</small></th><td class="cap">152.2 fl oz<small>4,500 ml</small></td><td class="dims">14.57 × 7.87 × 2.83 in<small>37 × 20 × 7.2 cm</small></td><td class="resin">PS</td><td class="count">12<span> sets/carton</span></td><td class="use">Banquet tiramisu and catering slabs</td><td class="add"><button type="button" data-model="HK-034" aria-pressed="false">+ Add to Quote</button></td></tr>
+    <table><thead><tr><th>Model</th><th>Capacity</th><th>Outside dimensions</th><th>Base</th><th>Sets/carton</th><th>Suggested use</th><th>Reference price</th><th><span class="sr">Add model to quote</span></th></tr></thead><tbody><tr data-group="single"><th scope="row"><a href="/products#ssm-002">SSM-002</a><small>Compact sampler</small></th><td class="cap">8.1 fl oz<small>240 ml</small></td><td class="dims">4.65 × 2.36 × 2.01 in<small>11.8 × 6 × 5.1 cm</small></td><td class="resin">PS</td><td class="count">294<span> sets/carton</span></td><td class="use">Tasting flights, mini éclairs and dessert bars</td><td class="price-cell"><!-- home-price:ssm-002 --><span class="home-price"><strong>US$0.24–0.25</strong> / set <small>258-set lots · <a href="/products#ssm-002" aria-label="View price tiers for SSM-002">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SSM-002" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="single"><th scope="row"><a href="/products#ssm-012">SSM-012</a><small>Tall single serve</small></th><td class="cap">11.8 fl oz<small>350 ml</small></td><td class="dims">4.65 × 2.36 × 2.76 in<small>11.8 × 6 × 7 cm</small></td><td class="resin">PS</td><td class="count">225<span> sets/carton</span></td><td class="use">Layered tiramisu with tall toppings</td><td class="price-cell"><!-- home-price:ssm-012 --><span class="home-price"><strong>US$0.24–0.26</strong> / set <small>180-set lots · <a href="/products#ssm-012" aria-label="View price tiers for SSM-012">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SSM-012" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="single"><th scope="row"><a href="/products#ssm-004">SSM-004</a><small>Square single serve</small></th><td class="cap">15.2 fl oz<small>450 ml</small></td><td class="dims">3.74 × 3.74 × 2.48 in<small>9.5 × 9.5 × 6.3 cm</small></td><td class="resin">PS</td><td class="count">200<span> sets/carton</span></td><td class="use">Square café portions and chilled grab-and-go displays</td><td class="price-cell"><!-- home-price:ssm-004 --><span class="home-price"><strong>US$0.26–0.30</strong> / set <small>30+ sets · <a href="/products#ssm-004" aria-label="View price tiers for SSM-004">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SSM-004" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="single"><th scope="row"><a href="/products#ssm-016">SSM-016</a><small>Round single serve</small></th><td class="cap">16.9 fl oz<small>500 ml</small></td><td class="dims">Ø4.80 × 2.17 in<small>Ø12.2 × 5.5 cm</small></td><td class="resin">PS</td><td class="count">147<span> sets/carton</span></td><td class="use">Round mousse cakes and cheesecakes</td><td class="price-cell"><!-- home-price:ssm-016 --><span class="home-price"><strong>US$0.20–0.25</strong> / set <small>50-set lots · <a href="/products#ssm-016" aria-label="View price tiers for SSM-016">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SSM-016" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="single"><th scope="row"><a href="/products#ssm-045">SSM-045</a><small>Standard portion</small></th><td class="cap">20.3 fl oz<small>600 ml</small></td><td class="dims">6.30 × 5.12 × 1.89 in<small>16 × 13 × 4.8 cm</small></td><td class="resin">PS</td><td class="count">117<span> sets/carton</span></td><td class="use">Low-profile mousse slices and brownies</td><td class="price-cell"><!-- home-price:ssm-045 --><span class="home-price"><strong>US$0.40</strong> / set <small>At 15 sets</small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SSM-045" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="family"><th scope="row"><a href="/products#sm-040">SM-040</a><small>Medium retail</small></th><td class="cap">42.3 fl oz<small>1,250 ml</small></td><td class="dims">7.87 × 5.35 × 2.17 in<small>20 × 13.6 × 5.5 cm</small></td><td class="resin">PS</td><td class="count">45<span> sets/carton</span></td><td class="use">Retail packs for supermarket chillers</td><td class="price-cell"><!-- home-price:sm-040 --><span class="home-price"><strong>US$0.60</strong> / set <small>At 15 sets</small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="SM-040" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="family"><th scope="row"><a href="/products#e1300">E1300</a><small>PET retail box</small></th><td class="cap">44.0 fl oz<small>1,300 ml</small></td><td class="dims">7.09 × 5.12 × 2.52 in<small>18 × 13 × 6.4 cm</small></td><td class="resin">PET</td><td class="count">96<span> sets/carton</span></td><td class="use">Chilled delivery trials for retail tiramisu</td><td class="price-cell"><!-- home-price:e1300 --><span class="home-price"><strong>US$0.55</strong> / set <small>At 15 sets</small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="E1300" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="family"><th scope="row"><a href="/products#hk-21157">HK-21157</a><small>Family size</small></th><td class="cap">60.9 fl oz<small>1,800 ml</small></td><td class="dims">8.27 × 5.91 × 2.76 in<small>21 × 15 × 7 cm</small></td><td class="resin">PS</td><td class="count">72<span> sets/carton</span></td><td class="use">Family portions and holiday pre-orders</td><td class="price-cell"><!-- home-price:hk-21157 --><span class="home-price"><strong>US$1.20–1.50</strong> / set <small>45+ sets · <a href="/products#hk-21157" aria-label="View price tiers for HK-21157">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="HK-21157" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="catering"><th scope="row"><a href="/products#hk-28188">HK-28188</a><small>Large sharing box</small></th><td class="cap">135.3 fl oz<small>4,000 ml</small></td><td class="dims">11.02 × 7.09 × 3.15 in<small>28 × 18 × 8 cm</small></td><td class="resin">PS</td><td class="count">28<span> sets/carton</span></td><td class="use">Wedding dessert tables and sharing trays</td><td class="price-cell"><!-- home-price:hk-28188 --><span class="home-price"><strong>US$2.30–2.50</strong> / set <small>28+ sets · <a href="/products#hk-28188" aria-label="View price tiers for HK-28188">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="HK-28188" aria-pressed="false">+ Add to Quote</button></td></tr>
+<tr data-group="catering"><th scope="row"><a href="/products#hk-034">HK-034</a><small>Catering tray</small></th><td class="cap">152.2 fl oz<small>4,500 ml</small></td><td class="dims">14.57 × 7.87 × 2.83 in<small>37 × 20 × 7.2 cm</small></td><td class="resin">PS</td><td class="count">12<span> sets/carton</span></td><td class="use">Banquet tiramisu and catering slabs</td><td class="price-cell"><!-- home-price:hk-034 --><span class="home-price"><strong>US$3.00–3.50</strong> / set <small>12+ sets · <a href="/products#hk-034" aria-label="View price tiers for HK-034">Price tiers</a></small></span><!-- /home-price --></td><td class="add"><button type="button" data-model="HK-034" aria-pressed="false">+ Add to Quote</button></td></tr>
 </tbody></table>
   </div>
-  <div id="gallery" class="packs"><article class="pack" data-group="single"><a href="/products#ssm-002"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-002-clear-rectangular-box-300ml.webp" alt="SSM-002 240 ml clear PS tiramisu container (11.8 × 6 × 5.1 cm)"><h3>SSM-002 <small>PS</small></h3></a><b>8.1 fl oz · 240 ml</b><br>4.65 × 2.36 × 2.01 in<br>11.8 × 6 × 5.1 cm<br>294 sets/carton<button type="button" data-model="SSM-002" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="single"><a href="/products#ssm-012"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-012-clear-rectangular-box-400ml.webp" alt="SSM-012 350 ml clear PS tiramisu container (11.8 × 6 × 7 cm)"><h3>SSM-012 <small>PS</small></h3></a><b>11.8 fl oz · 350 ml</b><br>4.65 × 2.36 × 2.76 in<br>11.8 × 6 × 7 cm<br>225 sets/carton<button type="button" data-model="SSM-012" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="single"><a href="/products#ssm-004"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-004-clear-square-box-450ml.webp" alt="SSM-004 450 ml clear PS tiramisu container (9.5 × 9.5 × 6.3 cm)"><h3>SSM-004 <small>PS</small></h3></a><b>15.2 fl oz · 450 ml</b><br>3.74 × 3.74 × 2.48 in<br>9.5 × 9.5 × 6.3 cm<br>200 sets/carton<button type="button" data-model="SSM-004" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="single"><a href="/products#ssm-016"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-016-clear-round-dessert-container-600ml.webp" alt="SSM-016 500 ml clear PS tiramisu container (Ø12.2 × 5.5 cm)"><h3>SSM-016 <small>PS</small></h3></a><b>16.9 fl oz · 500 ml</b><br>Ø4.80 × 2.17 in<br>Ø12.2 × 5.5 cm<br>147 sets/carton<button type="button" data-model="SSM-016" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="single"><a href="/products#ssm-045"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-045-clear-dessert-container-600ml.webp" alt="SSM-045 600 ml clear PS tiramisu container (16 × 13 × 4.8 cm)"><h3>SSM-045 <small>PS</small></h3></a><b>20.3 fl oz · 600 ml</b><br>6.30 × 5.12 × 1.89 in<br>16 × 13 × 4.8 cm<br>117 sets/carton<button type="button" data-model="SSM-045" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="family"><a href="/products#sm-040"><img width="800" height="800" loading="lazy" src="assets/img/products/sm-040-clear-tiramisu-box-1250ml.webp" alt="SM-040 1,250 ml clear PS tiramisu container (20 × 13.6 × 5.5 cm)"><h3>SM-040 <small>PS</small></h3></a><b>42.3 fl oz · 1,250 ml</b><br>7.87 × 5.35 × 2.17 in<br>20 × 13.6 × 5.5 cm<br>45 sets/carton<button type="button" data-model="SM-040" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="family"><a href="/products#e1300"><img width="800" height="800" loading="lazy" src="assets/img/products/e1300-clear-pet-dessert-box-1300ml.webp" alt="E1300 1,300 ml clear PET tiramisu container (18 × 13 × 6.4 cm)"><h3>E1300 <small>PET</small></h3></a><b>44.0 fl oz · 1,300 ml</b><br>7.09 × 5.12 × 2.52 in<br>18 × 13 × 6.4 cm<br>96 sets/carton<button type="button" data-model="E1300" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="family"><a href="/products#hk-21157"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-21157-clear-tiramisu-container-1800ml.webp" alt="HK-21157 1,800 ml clear PS tiramisu container (21 × 15 × 7 cm)"><h3>HK-21157 <small>PS</small></h3></a><b>60.9 fl oz · 1,800 ml</b><br>8.27 × 5.91 × 2.76 in<br>21 × 15 × 7 cm<br>72 sets/carton<button type="button" data-model="HK-21157" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="catering"><a href="/products#hk-28188"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-28188-large-clear-tiramisu-box-4000ml.webp" alt="HK-28188 4,000 ml clear PS tiramisu container (28 × 18 × 8 cm)"><h3>HK-28188 <small>PS</small></h3></a><b>135.3 fl oz · 4,000 ml</b><br>11.02 × 7.09 × 3.15 in<br>28 × 18 × 8 cm<br>28 sets/carton<button type="button" data-model="HK-28188" aria-pressed="false">+ Add to Quote</button></article>
-<article class="pack" data-group="catering"><a href="/products#hk-034"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-034-large-clear-tiramisu-box-4500ml.webp" alt="HK-034 4,500 ml clear PS tiramisu container (37 × 20 × 7.2 cm)"><h3>HK-034 <small>PS</small></h3></a><b>152.2 fl oz · 4,500 ml</b><br>14.57 × 7.87 × 2.83 in<br>37 × 20 × 7.2 cm<br>12 sets/carton<button type="button" data-model="HK-034" aria-pressed="false">+ Add to Quote</button></article>
+  <div id="gallery" class="packs"><article class="pack" data-group="single"><a href="/products#ssm-002"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-002-clear-rectangular-box-300ml.webp" alt="SSM-002 240 ml clear PS tiramisu container (11.8 × 6 × 5.1 cm)"><h3>SSM-002 <small>PS</small></h3></a><b>8.1 fl oz · 240 ml</b><br>4.65 × 2.36 × 2.01 in<br>11.8 × 6 × 5.1 cm<br>294 sets/carton<!-- home-price:ssm-002 --><span class="home-price"><strong>US$0.24–0.25</strong> / set <small>258-set lots · <a href="/products#ssm-002" aria-label="View price tiers for SSM-002">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="SSM-002" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="single"><a href="/products#ssm-012"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-012-clear-rectangular-box-400ml.webp" alt="SSM-012 350 ml clear PS tiramisu container (11.8 × 6 × 7 cm)"><h3>SSM-012 <small>PS</small></h3></a><b>11.8 fl oz · 350 ml</b><br>4.65 × 2.36 × 2.76 in<br>11.8 × 6 × 7 cm<br>225 sets/carton<!-- home-price:ssm-012 --><span class="home-price"><strong>US$0.24–0.26</strong> / set <small>180-set lots · <a href="/products#ssm-012" aria-label="View price tiers for SSM-012">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="SSM-012" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="single"><a href="/products#ssm-004"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-004-clear-square-box-450ml.webp" alt="SSM-004 450 ml clear PS tiramisu container (9.5 × 9.5 × 6.3 cm)"><h3>SSM-004 <small>PS</small></h3></a><b>15.2 fl oz · 450 ml</b><br>3.74 × 3.74 × 2.48 in<br>9.5 × 9.5 × 6.3 cm<br>200 sets/carton<!-- home-price:ssm-004 --><span class="home-price"><strong>US$0.26–0.30</strong> / set <small>30+ sets · <a href="/products#ssm-004" aria-label="View price tiers for SSM-004">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="SSM-004" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="single"><a href="/products#ssm-016"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-016-clear-round-dessert-container-600ml.webp" alt="SSM-016 500 ml clear PS tiramisu container (Ø12.2 × 5.5 cm)"><h3>SSM-016 <small>PS</small></h3></a><b>16.9 fl oz · 500 ml</b><br>Ø4.80 × 2.17 in<br>Ø12.2 × 5.5 cm<br>147 sets/carton<!-- home-price:ssm-016 --><span class="home-price"><strong>US$0.20–0.25</strong> / set <small>50-set lots · <a href="/products#ssm-016" aria-label="View price tiers for SSM-016">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="SSM-016" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="single"><a href="/products#ssm-045"><img width="800" height="800" loading="lazy" src="assets/img/products/ssm-045-clear-dessert-container-600ml.webp" alt="SSM-045 600 ml clear PS tiramisu container (16 × 13 × 4.8 cm)"><h3>SSM-045 <small>PS</small></h3></a><b>20.3 fl oz · 600 ml</b><br>6.30 × 5.12 × 1.89 in<br>16 × 13 × 4.8 cm<br>117 sets/carton<!-- home-price:ssm-045 --><span class="home-price"><strong>US$0.40</strong> / set <small>At 15 sets</small></span><!-- /home-price --><button type="button" data-model="SSM-045" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="family"><a href="/products#sm-040"><img width="800" height="800" loading="lazy" src="assets/img/products/sm-040-clear-tiramisu-box-1250ml.webp" alt="SM-040 1,250 ml clear PS tiramisu container (20 × 13.6 × 5.5 cm)"><h3>SM-040 <small>PS</small></h3></a><b>42.3 fl oz · 1,250 ml</b><br>7.87 × 5.35 × 2.17 in<br>20 × 13.6 × 5.5 cm<br>45 sets/carton<!-- home-price:sm-040 --><span class="home-price"><strong>US$0.60</strong> / set <small>At 15 sets</small></span><!-- /home-price --><button type="button" data-model="SM-040" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="family"><a href="/products#e1300"><img width="800" height="800" loading="lazy" src="assets/img/products/e1300-clear-pet-dessert-box-1300ml.webp" alt="E1300 1,300 ml clear PET tiramisu container (18 × 13 × 6.4 cm)"><h3>E1300 <small>PET</small></h3></a><b>44.0 fl oz · 1,300 ml</b><br>7.09 × 5.12 × 2.52 in<br>18 × 13 × 6.4 cm<br>96 sets/carton<!-- home-price:e1300 --><span class="home-price"><strong>US$0.55</strong> / set <small>At 15 sets</small></span><!-- /home-price --><button type="button" data-model="E1300" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="family"><a href="/products#hk-21157"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-21157-clear-tiramisu-container-1800ml.webp" alt="HK-21157 1,800 ml clear PS tiramisu container (21 × 15 × 7 cm)"><h3>HK-21157 <small>PS</small></h3></a><b>60.9 fl oz · 1,800 ml</b><br>8.27 × 5.91 × 2.76 in<br>21 × 15 × 7 cm<br>72 sets/carton<!-- home-price:hk-21157 --><span class="home-price"><strong>US$1.20–1.50</strong> / set <small>45+ sets · <a href="/products#hk-21157" aria-label="View price tiers for HK-21157">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="HK-21157" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="catering"><a href="/products#hk-28188"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-28188-large-clear-tiramisu-box-4000ml.webp" alt="HK-28188 4,000 ml clear PS tiramisu container (28 × 18 × 8 cm)"><h3>HK-28188 <small>PS</small></h3></a><b>135.3 fl oz · 4,000 ml</b><br>11.02 × 7.09 × 3.15 in<br>28 × 18 × 8 cm<br>28 sets/carton<!-- home-price:hk-28188 --><span class="home-price"><strong>US$2.30–2.50</strong> / set <small>28+ sets · <a href="/products#hk-28188" aria-label="View price tiers for HK-28188">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="HK-28188" aria-pressed="false">+ Add to Quote</button></article>
+<article class="pack" data-group="catering"><a href="/products#hk-034"><img width="800" height="800" loading="lazy" src="assets/img/products/hk-034-large-clear-tiramisu-box-4500ml.webp" alt="HK-034 4,500 ml clear PS tiramisu container (37 × 20 × 7.2 cm)"><h3>HK-034 <small>PS</small></h3></a><b>152.2 fl oz · 4,500 ml</b><br>14.57 × 7.87 × 2.83 in<br>37 × 20 × 7.2 cm<br>12 sets/carton<!-- home-price:hk-034 --><span class="home-price"><strong>US$3.00–3.50</strong> / set <small>12+ sets · <a href="/products#hk-034" aria-label="View price tiers for HK-034">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="HK-034" aria-pressed="false">+ Add to Quote</button></article>
 </div>
   <a class="link size-comparison" data-group="catering" href="/clear-dessert-box-sizes"><span>Compare large tiramisu container sizes with lids</span> <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
   <p class="note"><strong>1 set = 1 box + 1 matching lid.</strong> On the drawings, “pcs/ctn” means sets per carton. US fluid ounces are approximate. Check lid clearance with a filled sample.</p>
+  <p class="price-terms">Prices are per set. Pricing lots may differ from carton counts. Freight and customization are extra.</p>
 </section>
 <section class="container block" id="metal-range" aria-labelledby="metal-heading">
   <div class="line">
@@ -757,7 +807,7 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
         <h3>Metal tiramisu tins</h3>
       </a>
       <p><strong>4 sizes</strong> with clasp lids<span>Optional printed sleeve</span></p>
-      <button type="button" data-model="Metal clasp tins" aria-pressed="false">+ Add to Quote</button>
+      <!-- home-price:clasp-tins --><span class="home-price"><strong>Price on request</strong></span><!-- /home-price --><button type="button" data-model="Metal clasp tins" aria-pressed="false">+ Add to Quote</button>
     </article>
     <article>
       <a href="/mini-aluminum-loaf-pans-with-lids">
@@ -765,7 +815,7 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
         <h3>N214(166) foil pan</h3>
       </a>
       <p><strong>200 ml max.</strong> · PET lid<span>2,500 sets per carton</span></p>
-      <button type="button" data-model="N214(166)" aria-pressed="false">+ Add to Quote</button>
+      <!-- home-price:n214-166 --><span class="home-price"><strong>US$0.05–0.06</strong> / set <small>2,500+ sets · <a href="/products#n214-166" aria-label="View price tiers for N214(166)">Price tiers</a></small></span><!-- /home-price --><button type="button" data-model="N214(166)" aria-pressed="false">+ Add to Quote</button>
     </article>
     <article>
       <a href="/metal-tiramisu-boxes#nx-309">
@@ -773,7 +823,7 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
         <h3>NX-309 pedestal bowl</h3>
       </a>
       <p><strong>39 cm</strong> rim diameter<span>24.5 cm overall height</span></p>
-      <button type="button" data-model="NX-309" aria-pressed="false">+ Add to Quote</button>
+      <!-- home-price:nx-309 --><span class="home-price"><strong>Price on request</strong></span><!-- /home-price --><button type="button" data-model="NX-309" aria-pressed="false">+ Add to Quote</button>
     </article>
     <article>
       <a href="/metal-tiramisu-boxes#nx-310">
@@ -781,7 +831,7 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
         <h3>NX-310 pedestal bowl</h3>
       </a>
       <p><strong>35.3 cm</strong> rim diameter<span>22.5 cm overall height</span></p>
-      <button type="button" data-model="NX-310" aria-pressed="false">+ Add to Quote</button>
+      <!-- home-price:nx-310 --><span class="home-price"><strong>Price on request</strong></span><!-- /home-price --><button type="button" data-model="NX-310" aria-pressed="false">+ Add to Quote</button>
     </article>
   </div>
   <p class="metal-note">We quote stainless steel bowls individually. Ask separately about the small serving cups.</p>
@@ -811,17 +861,18 @@ details p{margin:0 0 22px;font-size:16px;max-width:70ch}
         </div>
       </fieldset>
       <div class="dish-specs" aria-live="polite" aria-atomic="true">
-        <p data-dish="OGBD-08L" hidden><a href="/products#oval-glass-dish-08l">OGBD-08L</a> · 0.8 L<span>20.5 × 13.7 × 4.8 cm · 0.42 kg</span></p>
-        <p data-dish="OGBD-15L"><a href="/products#oval-glass-dish-15l">OGBD-15L</a> · 1.5 L<span>25.6 × 18 × 6 cm · 0.75 kg</span></p>
-        <p data-dish="OGBD-24L" hidden><a href="/products#oval-glass-dish-24l">OGBD-24L</a> · 2.4 L<span>30.3 × 21 × 6.6 cm · 1 kg</span></p>
-        <p data-dish="OGBD-3L" hidden><a href="/products#oval-glass-dish-3l">OGBD-3L</a> · 3 L<span>35 × 24 × 6.6 cm · 1.25 kg</span></p>
-        <p data-dish="OGBD-4L" hidden><a href="/products#oval-glass-dish-4l">OGBD-4L</a> · 4 L<span>39.2 × 27.4 × 6.8 cm · 1.83 kg</span></p>
+        <p data-dish="OGBD-08L" hidden><a href="/products#oval-glass-dish-08l">OGBD-08L</a> · 0.8 L<span>20.5 × 13.7 × 4.8 cm · 0.42 kg</span><!-- home-price:oval-glass-dish-08l --><span class="home-price"><strong>US$2.00</strong> / dish <small>At 10 dishes</small></span><!-- /home-price --></p>
+        <p data-dish="OGBD-15L"><a href="/products#oval-glass-dish-15l">OGBD-15L</a> · 1.5 L<span>25.6 × 18 × 6 cm · 0.75 kg</span><!-- home-price:oval-glass-dish-15l --><span class="home-price"><strong>US$3.50</strong> / dish <small>At 10 dishes</small></span><!-- /home-price --></p>
+        <p data-dish="OGBD-24L" hidden><a href="/products#oval-glass-dish-24l">OGBD-24L</a> · 2.4 L<span>30.3 × 21 × 6.6 cm · 1 kg</span><!-- home-price:oval-glass-dish-24l --><span class="home-price"><strong>US$4.50</strong> / dish <small>At 10 dishes</small></span><!-- /home-price --></p>
+        <p data-dish="OGBD-3L" hidden><a href="/products#oval-glass-dish-3l">OGBD-3L</a> · 3 L<span>35 × 24 × 6.6 cm · 1.25 kg</span><!-- home-price:oval-glass-dish-3l --><span class="home-price"><strong>US$6.00</strong> / dish <small>At 10 dishes</small></span><!-- /home-price --></p>
+        <p data-dish="OGBD-4L" hidden><a href="/products#oval-glass-dish-4l">OGBD-4L</a> · 4 L<span>39.2 × 27.4 × 6.8 cm · 1.83 kg</span><!-- home-price:oval-glass-dish-4l --><span class="home-price"><strong>US$6.50</strong> / dish <small>At 10 dishes</small></span><!-- /home-price --></p>
       </div>
-      <p class="dish-note">Priced per dish. Ask about covers separately.</p>
+      <p class="dish-note">Ask about covers separately.</p>
       <button type="button" data-model="OGBD-15L" aria-pressed="false">+ Add to Quote</button>
     </div>
     <a class="dish-serving" href="/glass-baking-dishes"><img src="/assets/img/guides/photography/oval-glass-tiramisu-serving-dish.webp" width="1200" height="750" alt="Wedding tiramisu served in an oval glass dish with Just Married lettering" loading="lazy" decoding="async"></a>
   </div>
+  <p class="price-terms">All wholesale prices on this page are for reference. Freight and customization are extra. We confirm final prices in your quote.</p>
 </section>
 <section id="custom" class="tint">
   <div class="container pair block">
